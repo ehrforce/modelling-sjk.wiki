@@ -11,6 +11,7 @@ Første nivå i arbeidsflyten er å avklare hvorvidt det foreligger bildediagnos
 
 Dersom det er gjort bildediagnostikk er det av interesse hvilke modaliteter som er utført. Modalitet definers med følgende koder fra kodelisten `DICOM_modality`:
 
+.Modaliteter fra kodelisten `DICOM_modality`
 [cols="1,2", options="header"]
 |===
 | Kode | Navn
@@ -31,6 +32,7 @@ Hver modalitet som kartlegges defineres i en instans av det innebygde CLUSTER i 
 == Navn på undersøkelse
 Det er definert et sett med bildediagnostiske undersøkelser. Her brukes SNOMED-CT koder for å definere undersøkelsen. Tabellen under viser kodene som er i bruk:
 
+.SNOMED-CT koder for bildediagnostiske undersøkelser
 [cols="1,2", options="header"]
 |===
 | Kode      | Navn
@@ -52,6 +54,7 @@ PET-MR-Undersøkelse har ikke SNOMED-CT kode. Hva gjør vi med den????
 == Teknikk
 Teknikk er en annen dimensjon ved de bildediagnostiske undersøkelsene. De defineres med SNOMED-CT som angitt i tabellen under.
 
+.SNOMED-CT koder for teknikk
 [cols="1,3", options="header"]
 |===
 | Kode       | Navn
@@ -67,7 +70,8 @@ Teknikk er en annen dimensjon ved de bildediagnostiske undersøkelsene. De defin
 == Kroppsdel som er undersøkt
 Kroppsdelene som undersøkes defineres med SNOMED-CT koder. Tabellen under viser de som er i bruk så langt.
 
-[cols="1,2", options="header"]
+.SNOMED-CT koder for kroppsdel
+[cols="5,20", options="header"]
 |===
 | Kode      | Navn
 | 69536005  | Caput (hode)
@@ -87,16 +91,23 @@ Kroppsdelene som undersøkes defineres med SNOMED-CT koder. Tabellen under viser
 
 Opplisting er ment som en overordnet beskrivelse av strukturen i Template
 
-* `1..1` _OBSERVATION_ Kartlegging om diagnostiske undersøkelser
-** `1..1` _DV_CODED_TEXT_ Kartleggingsformål
-** `1..1` _DV_CODED_TEXT_ Er bildediagnostikk utført?
-** `0..1` _DV_TEXT_ Overordnet beskrivelse av bildediagnostikk
-** `0..*` _CLUSTER_ Per modalitet
-*** `1..1` _DV_CODED_TEXT_ Modalitet
-*** `1..1` _DV_CODED_TEXT_ Er modalitet utført?
-*** `1..*` _DV_CODED_TEXT_ Undersøkelsesnavn
-*** `1..*` _DV_CODED_TEXT_ Kroppsdel
-*** `0..1` _DV_DATE_ Dato
-*** `0..1` _DV_TEXT_ Resyme
-*** `0..*` _DV_CODED_TEXT_ Teknikk
+[cols="1,5,10,10"]
+|===
+|`1..1` 3+h|openEHR-EHR-OBSERVATION.investigation_screening.v1
+|`1..1`|_DV_CODED_TEXT_ |Kartleggingsformål | no.onk.kartlegging::02 Bildediagnostikk
+|`1..1`|_DV_CODED_TEXT_ |Er bildediagnostikk utført?| Ja,Nei,Ukjent
+|`0..1`|_DV_TEXT_ |Overordnet beskrivelse av bildediagnostikk| Fri tekst som oppsummerer bildediagnostikk. Kan også brukes når svaret er nei eller ukjent. 
+
+|`0..*` 3+h|openEHR-EHR-CLUSTER.imaging_examination_screening.v0
+|`1..1`|_DV_CODED_TEXT_| Modalitet| Kodeverk `DICOM_modality`
+|`1..1`|_DV_CODED_TEXT_ |Er modalitet utført?| Ja,Nei
+|`1..*`|_DV_CODED_TEXT_ |Undersøkelsesnavn|SNOMED-CT kode for undersøkelse
+|`1..*`|_DV_CODED_TEXT_| Kroppsdel| SNOMED-CT kode for kroppsdel
+|`0..1`|_DV_DATE_ |Dato|
+|`0..1`|_DV_TEXT_ |Resyme| Fritekst oppsummering per modalitet 
+|`0..*`|_DV_CODED_TEXT_ |Teknikk| SNOMED-CT kode for teknikk
+
+
+|=== 
+
 
