@@ -27,3 +27,51 @@ Dersom det er gjort bildediagnostikk er det av interesse hvilke modaliteter som 
 
 Hver modalitet som kartlegges defineres i en instans av det innebygde CLUSTER i kartleggingsarketypen, og med å svare på spørsmålet *Er denne undersøkelsen utført?* med alternativene Ja eller Nei. 
 
+## Navn på undersøkelse 
+Det er definert et sett med bildediagnostiske undersøkelser. Her brukes SNOMED-CT koder for å definere undersøkelsen. Tabellen under viser kodene som er i bruk: 
+
+| Kode      | Navn                    |
+|-----------|-------------------------|
+| 16310003  | Ultralyd                |
+| 113091000 | MR                      |
+| 77477000  | CT                      |
+| 41747008  | Skjelettscintigrafi     |
+| 450436003 | PET-CT-undersøkelse     |
+| 71651007  | Mammografi              |
+| 363679005 | Annen bildediagnostikk  |
+| ???       | PET-MR-undersøkelse     |
+
+> MERK: PET-MR-Undersøkelse har ikke SNOMED-CT kode. Hva gjør vi med den???? 
+
+## Teknikk 
+Teknikk er en annen dimensjon ved de bildediagnostiske undersøkelsene. De defineres med SNOMED-CT som angitt i tabellen under. 
+
+
+| Kode       | Navn                                      |
+|------------|-------------------------------------------|
+| 726551006  | Kontrast mammografi                       |
+| 241058008  | Forstørrelsesmammografi                   |
+| 450566007  | Tomosyntese (DBT)                         |
+| 1331946003 | CT med kontrast                           |
+| 765172009  | Doppler ultrasound (procedure)            |
+| 443631006  | Ultrasonography with contrast (procedure) |
+| 433231002  | Contrast echocardiography (procedure)     |
+
+## Kroppsdel som er undersøkt 
+Kroppsdelene som undersøkes defineres med SNOMED-CT koder. Tabellen under viser de som er i bruk så langt. 
+
+
+| Kode      | Navn                             |
+|-----------|----------------------------------|
+| 69536005  | Caput (hode)                     |
+| 421060004 | Columna vertebralis (ryggrad)    |
+| 51185008  | Thorax (brystkasse)              |
+| 76752008  | Mamma (bryst)                    |
+| 91470000  | Aksille                          |
+| 39607008  | Lunge                            |
+| 818983003 | Abdomen                          |
+| 10200004  | Lever                            |
+| 3120008   | Pleura                           |
+| 12921003  | Pelvis (bekken)                  |
+| 113192009 | Skjelett                         |
+
