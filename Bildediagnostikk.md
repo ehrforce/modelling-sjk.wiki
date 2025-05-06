@@ -75,3 +75,21 @@ Kroppsdelene som undersøkes defineres med SNOMED-CT koder. Tabellen under viser
 | 12921003  | Pelvis (bekken)                  |
 | 113192009 | Skjelett                         |
 
+
+## Modellene oppsummert 
+
+Opplisting er ment som en overordnet beskrivelse av strukturen i Template 
+
+- `1..1` *OBSERVATION*  Kartlegging 
+  - `1..1` *DV_CODED_TEXT*  Kartleggingsformål 
+  - `1..1` *DV_CODED_TEXT* Er bildediagnostikk utført? 
+  - `0..1` *DV_TEXT* Overordnet beskrivelse av bildediagnostikk 
+  - `0..*` *CLUSTER* Per modalitet 
+    - `1..1` *DV_CODED_TEXT* Modalitet 
+    - `1..1` *DV_CODED_TEXT* Er modalitet utført?
+    - `1..*` *DV_CODED_TEXT* Undersøkelsesnavn
+    - `1..*` *DV_CODED_TEXT* Kroppsdel
+    - `0..1` *DV_DATE* Dato
+    - `0..1` *DV_TEXT* Resyme 
+    - `0..*` *DV_CODED_TEXT* Teknikk 
+
