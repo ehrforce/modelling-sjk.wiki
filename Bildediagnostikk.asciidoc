@@ -9,7 +9,12 @@ Første nivå i arbeidsflyten er å avklare hvorvidt det foreligger bildediagnos
 * Kartleggingsformålet er definert med koden: `no.onk.kartlegging::02|Bildediagnostikk|`.
 * Brukeren svarer i skjermbildet på spørsmålet _Er bildediagnostiske undersøkelser gjennomført?_ med svaralternativ Ja, Nei eller Ukjent.
 
-Dersom det er gjort bildediagnostikk er det av interesse hvilke modaliteter som er utført. Modalitet definers med følgende koder fra kodelisten `DICOM_modality`:
+Dersom det er gjort bildediagnostikk er det av interesse hvilke modaliteter som er utført. 
+
+== Modalitet og navn på undersøkelser 
+
+=== Modalitet
+Modalitet definers med følgende koder fra kodelisten `DICOM_modality`:
 
 .Modaliteter fra kodelisten `DICOM_modality`
 [cols="1,2", options="header"]
@@ -29,7 +34,7 @@ Dersom det er gjort bildediagnostikk er det av interesse hvilke modaliteter som 
 
 Hver modalitet som kartlegges defineres i en instans av det innebygde CLUSTER i kartleggingsarketypen, og med å svare på spørsmålet _Er denne undersøkelsen utført?_ med alternativene Ja eller Nei.
 
-== Navn på undersøkelse
+=== Navn på undersøkelse
 Det er definert et sett med bildediagnostiske undersøkelser. Her brukes SNOMED-CT koder for å definere undersøkelsen. Tabellen under viser kodene som er i bruk:
 
 .SNOMED-CT koder for bildediagnostiske undersøkelser
@@ -47,9 +52,28 @@ Det er definert et sett med bildediagnostiske undersøkelser. Her brukes SNOMED-
 |===
 
 [NOTE]
-====
 PET-MR-Undersøkelse har ikke SNOMED-CT kode. Hva gjør vi med den????
-====
+
+
+=== Modalitet mappet til undersøkelse
+Bruken av kodeverk i dag indikerer en sterk kobling mellom modalitet og navn på undersøkelse. Det er nærmeste en en-til-en mapping mellom disse. Tabellen under viser disse koblingene: 
+
+.Koblingen mellom modalitet og undersøkelse
+[cols="1,2,4", options="header"]
+|===
+| Kode | Navn | Undersøkelser
+| RG   | Røntgen | 
+| MG   | Mammografi | 71651007::Mammografi
+| US   | Ultralyd| 16310003::Ultralyd
+| CT   | CT | 77477000::CT
+| MR   | MR | 113091000::MR
+| NM   | Nukleærmedisin|
+| PT   | PET|
+| PTCT | PET-CT | 450436003::PET-CT-undersøkelse
+| PTMR | PET-MR| ???::PET-MR-undersøkelse
+| OT   | Annen modalitet | 363679005::Annen bildediagnostikk
+|===
+
 
 == Teknikk
 Teknikk er en annen dimensjon ved de bildediagnostiske undersøkelsene. De defineres med SNOMED-CT som angitt i tabellen under.
