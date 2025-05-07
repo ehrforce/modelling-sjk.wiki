@@ -51,6 +51,10 @@ Det er definert et sett med bildediagnostiske undersøkelser. Her brukes SNOMED-
 | ???       | PET-MR-undersøkelse
 |===
 
+[WARNING]
+Koden for annen bildediagnostikk er den generelle koden for bildediagnostikk. +
+https://browser.ihtsdotools.org/?perspective=full&conceptId1=363679005&edition=MAIN/SNOMEDCT-NO&release=&languages=no,en 
+
 [NOTE]
 PET-MR-Undersøkelse har ikke SNOMED-CT kode. Hva gjør vi med den????
 
@@ -81,15 +85,21 @@ Teknikk er en annen dimensjon ved de bildediagnostiske undersøkelsene. De defin
 .SNOMED-CT koder for teknikk
 [cols="1,3", options="header"]
 |===
+2+h|Mammografi spesifikke
 | Kode       | Navn
-| 726551006  | Kontrast mammografi
-| 241058008  | Forstørrelsesmammografi
-| 450566007  | Tomosyntese (DBT)
-| 1331946003 | CT med kontrast
+| 726551006  | Kontrast mammografi (prosedyre)
+| 241058008  | Forstørrelsesmammografi (prosedyre)
+| 450566007  | Tomosyntese (DBT) (prosedyre)
+
+2+h|Andre teknikker
+| 1331946003 | CT med kontrast (prosedyre)
 | 765172009  | Doppler ultrasound (procedure)
 | 443631006  | Ultrasonography with contrast (procedure)
 | 433231002  | Contrast echocardiography (procedure)
+
 |===
+
+CAUTION:: Er ikke teknikk det samme som undersøkelsesnavn? Hva skiller disse fra hverandre? 
 
 == Kroppsdel som er undersøkt
 Kroppsdelene som undersøkes defineres med SNOMED-CT koder. Tabellen under viser de som er i bruk så langt.
