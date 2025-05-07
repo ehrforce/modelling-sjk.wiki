@@ -9,7 +9,7 @@ Første nivå i arbeidsflyten er å avklare hvorvidt det foreligger bildediagnos
 * Kartleggingsformålet er definert med koden: `no.onk.kartlegging::02|Bildediagnostikk|`.
 * Brukeren svarer i skjermbildet på spørsmålet _Er bildediagnostiske undersøkelser gjennomført?_ med svaralternativ Ja, Nei eller Ukjent.
 
-Dersom det er gjort bildediagnostikk er det av interesse hvilke modaliteter som er utført. 
+Dersom det er gjort bildediagnostikk er det av interesse hvilke modaliteter og undersøkelser som er utført. Denne type data er spesfikk for radiologifagområdet. Derfor bør det benyttes informasjonsmodeller (arketyper) som er tilpasset dette fagområdet. 
 
 == Modalitet og navn på undersøkelser 
 
@@ -79,7 +79,7 @@ Bruken av kodeverk i dag indikerer en sterk kobling mellom modalitet og navn på
 |===
 
 
-== Teknikk
+=== Teknikk
 Teknikk er en annen dimensjon ved de bildediagnostiske undersøkelsene. De defineres med SNOMED-CT som angitt i tabellen under.
 
 .SNOMED-CT koder for teknikk
@@ -144,4 +144,16 @@ Opplisting er ment som en overordnet beskrivelse av strukturen i Template
 
 |=== 
 
+
+
+=== Forslag til ny CLUSTER arketype 
+Det foreslås en ny CLUSTER arketype med foreløpig navn `openEHR-EHR-CLUSTER.imaging_examination_screening.v0`. 
+
+Denne arketypen er tiltenkt brukt på flere måter: 
+
+* I kartlegging av utførte bildediagnostiske undersøkelser
+* I et sammendrag av bildediagnostikk
+* I bildediagnostikk observasjons arketypen 
+
+Arketypen er modellert rett frem etter behovene som har kommet frem i prosjektet. Den representerer sånn sett en rendyrket modell som er enkle å forstå og bruke, både i brukergrensesnitt (skjema) og ved sekundærbruk av data. 
 
