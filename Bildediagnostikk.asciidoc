@@ -14,7 +14,10 @@ Dersom det er gjort bildediagnostikk er det av interesse hvilke modaliteter og u
 == Modalitet og navn på undersøkelser 
 
 === Modalitet
-Modalitet definers med følgende koder fra kodelisten `DICOM_modality`:
+Modalitet er innen medisinsk bildediagnostikk en type bildedannende enheter. Modaliteten sier med andre ord noe om utstyret som er i bruk. Ett og samme utstyr kan utføre forskjellige typer undersøkelser. 
+
+DICOM forvalter en liste med modaliteter. For prosjektet er det valgt å bruke deler av denne kodelisten. Kodelisten identifiseres som `DICOM_modality`.
+
 
 .Modaliteter fra kodelisten `DICOM_modality`
 [cols="1,2", options="header"]
@@ -32,9 +35,8 @@ Modalitet definers med følgende koder fra kodelisten `DICOM_modality`:
 | OT   | Annen modalitet
 |===
 
-Hver modalitet som kartlegges defineres i en instans av det innebygde CLUSTER i kartleggingsarketypen, og med å svare på spørsmålet _Er denne undersøkelsen utført?_ med alternativene Ja eller Nei.
 
-=== Navn på undersøkelse
+=== Radiologisk undersøkelse 
 Det er definert et sett med bildediagnostiske undersøkelser. Her brukes SNOMED-CT koder for å definere undersøkelsen. Tabellen under viser kodene som er i bruk:
 
 .SNOMED-CT koder for bildediagnostiske undersøkelser
@@ -101,8 +103,11 @@ Teknikk er en annen dimensjon ved de bildediagnostiske undersøkelsene. De defin
 
 CAUTION:: Er ikke teknikk det samme som undersøkelsesnavn? Hva skiller disse fra hverandre? 
 
-== Kroppsdel som er undersøkt
-Kroppsdelene som undersøkes defineres med SNOMED-CT koder. Tabellen under viser de som er i bruk så langt.
+== Anatomi - kroppsdel
+Beskrivelse av bildediagnostikk for kreft vil ofte angi hvilken kroppsdel som er undersøkt. Anatomien vil i praksis være veldig detaljert på beskrivelsen, f.eks. angivelse av sektor av det ene brystet. Kartleggingen derimot benytter en overordnet inndeling av kroppen i ulike deler. Det benyttes en kortliste av SNOMED-CT koder for å angi disse. 
+
+Tabellen under viser den grupperingen av kroppsdeler som er gjort i prosjektet med tilhørende SNOMED-CT kode. 
+
 
 .SNOMED-CT koder for kroppsdel
 [cols="5,20", options="header"]
