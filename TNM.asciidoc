@@ -1,12 +1,15 @@
 = Kodeverk for TNM 
 
+I det følgende listes opp kodelister og koder som benyttes for TNM klassifisering og stadiuminndeling for prosjektet. 
 
+Kodene er listet opp slik at de skal være mulig å kopiere og lime inn i Archetype Designer. 
 
 
 == Klinisk TNM 
 
 Kodeliste:: no.onk.tmn
 
+.Koder for klinisk vurdering av primærtumor
 ```
 TX	cTX
 T0	cT0
@@ -26,7 +29,7 @@ T4	cT4c
 T4d	cT4d
 ```
 
-
+.Koder for klinisk vurdering av lymfeknutemetastaser
 ```
 NX	cNX
 N0	cN0
@@ -35,7 +38,7 @@ N2	cN2
 N3	cN3
 ```
 
-
+.Koder for klinisk vurdering av fjernmetastaser
 ```
 M0	cM0
 M0(i+)	cM0(i+)
@@ -43,9 +46,11 @@ M1	cM1
 MX	MX
 ```
 
-### Patologisk TNM 
+== Patologisk TNM 
 
+Kodeliste:: no.onk.tmn
 
+.Koder for patologisk vurdering av primærtumor
 ```
 TX	pTX
 T0	pT0
@@ -65,10 +70,8 @@ T4c	pT4c
 T4d	pT4d
 ```
 
-
+.Koder for patologisk vurdering av lymfeknutemetastaser
 ```
-1229945006	pNX
-1229947003	pN0
 NX	pNX
 N0	pN0
 N0(i-)	pN0(i-)
@@ -89,7 +92,7 @@ N3b	pN3b
 N3c	pN3c
 ```
 
-
+.Koder for patologiske metastaser
 ```
 M0	pM0
 M1	pM1
@@ -101,6 +104,7 @@ MX	pMX
 
 Kodeliste:: no.onk.tmn.stadium
 
+.Koder for stadium 
 ```
 0	Stadium 0
 l	Stadium I
