@@ -164,3 +164,19 @@ Denne arketypen er tiltenkt brukt på flere måter:
 
 Arketypen er modellert rett frem etter behovene som har kommet frem i prosjektet. Den representerer sånn sett en rendyrket modell som er enkle å forstå og bruke, både i brukergrensesnitt (skjema) og ved sekundærbruk av data. 
 
+
+=== Forslag ved bruk av OBSERVATION imaging examination 
+
+Arketypen `openEHR-EHR-OBSERVATION.imaging_exam_result.v1` er utviklet for å beskrive resultatet av en bildediagnostisk undersøkelse av et individ, og som er gjort ved radiologiske metoder.
+
+Den har felter som : 
+
+|===
+|Undersøkelsesnavn|
+|Modalitet|
+|Kroppsdel|
+|Undersøkelsesdato|
+|Funn| 
+|Kommentar|
+
+|===

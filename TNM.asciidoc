@@ -1,0 +1,110 @@
+= Kodeverk for TNM 
+
+
+
+
+== Klinisk TNM 
+
+Kodeliste:: no.onk.tmn
+
+```
+TX	cTX
+T0	cT0
+Tis(DIS)	cTis(DCIS)
+Tis(Paget)	cTis(Paget)
+T1	cT1
+T1mi	cT1mi
+T1a	cT1a
+T1b	cT1b
+T1	cT1c
+T2	cT2
+T3	cT3
+T4	cT4
+T4a	cT4a
+T4b	cT4b
+T4	cT4c
+T4d	cT4d
+```
+
+
+```
+NX	cNX
+N0	cN0
+N1	cN1
+N2	cN2
+N3	cN3
+```
+
+
+```
+M0	cM0
+M0(i+)	cM0(i+)
+M1	cM1
+MX	MX
+```
+
+### Patologisk TNM 
+
+
+```
+TX	pTX
+T0	pT0
+Tis(DCIS)	pTis(DCIS)
+Tis(aget)	pTis(Paget)
+T1	pT1
+T1mi	pT1mi
+T1a	pT1a
+T1b	pT1b
+T1c	pT1c
+T2	pT2
+T3	pT3
+T4	pT4
+T4a	pT4a
+T4b	pT4b
+T4c	pT4c
+T4d	pT4d
+```
+
+
+```
+1229945006	pNX
+1229947003	pN0
+NX	pNX
+N0	pN0
+N0(i-)	pN0(i-)
+N0(i+)	pN0(i+)
+N0(mol-)	pN0(mol-)
+N0(mol+)	pN0(mol+)
+N1mi	pN1mi
+N1	pN1
+N1a	pN1a
+N1b	pN1b
+N1c	pN1c
+N2	pN2
+N2a	pN2a
+N2b	pN2b
+N3	pN3
+N3a	pN3a
+N3b	pN3b
+N3c	pN3c
+```
+
+
+```
+M0	pM0
+M1	pM1
+MX	pMX
+```
+
+
+== Stadium 
+
+Kodeliste:: no.onk.tmn.stadium
+
+```
+0	Stadium 0
+l	Stadium I
+ll	Stadium ll
+lll	Stadium lll
+lV	Stadium lV
+```
