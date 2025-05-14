@@ -1,0 +1,44 @@
+= SNOMED-CT koder for metastaser
+
+== Fjernmetastaser  
+
+Endelig liste 
+```
+39607008	Lunge
+113192009	Skjelett
+21483005 CNS (sentralnervesystemet)
+59441001	Lymfeknuter
+68171009	Aksillær lymfeknute
+10200004	Lever
+87784001	Bløtvev
+82849001	Retroperitoneum
+15425007	Peritoneum
+33840008	Periosteum
+699602007	Abdominale organer annet enn lever
+12738006	Hjerne
+14016003	Benmarg
+12738006	Hjerne
+39937001	Hud
+71616004	Muskulatur
+3120008	Pleura
+113276009	Tarm
+69695003	Magesekk
+431938005	Urinveier
+74964007	Annet
+```
+=== Spesifikt sted for fjernmetastaser 
+
+```
+261007001 Distant
+```
+
+MERK: Distant er en qualifier value 
+
+Tidligere var det også brukt koder som angir metastase. Disse er tatt med for historikkens skyld. 
+```
+94391008	Lungemetastase
+94222008	Skjelettmetastase
+94381002	Levermetastase
+```
+
+== 
