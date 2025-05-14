@@ -6,7 +6,7 @@ Endelig liste
 ```
 39607008	Lunge
 113192009	Skjelett
-21483005 CNS (sentralnervesystemet)
+21483005	CNS (sentralnervesystemet)
 59441001	Lymfeknuter
 68171009	Aksillær lymfeknute
 10200004	Lever
@@ -25,6 +25,7 @@ Endelig liste
 69695003	Magesekk
 431938005	Urinveier
 74964007	Annet
+
 ```
 === Spesifikt sted for fjernmetastaser 
 
