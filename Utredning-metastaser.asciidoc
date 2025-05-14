@@ -26,7 +26,25 @@ Endelig liste
 431938005	Urinveier
 74964007	Annet
 
+
 ```
+
+== Utredningsmetode 
+
+```
+58147004	Klinisk vurdering
+113011001	Palpasjon
+363679005	Bildediagnostikk
+116147009	Cytologi
+86273004	Biopsi
+65801008	Reseksjon
+74964007	Annet
+69466000	Ukjent
+```` 
+
+Reseksjon angir at noe er tatt ut med et "kuttende" instrument. Kan også benyttes for operasjonspreparat 
+
+
 === Spesifikt sted for fjernmetastaser 
 
 ```
