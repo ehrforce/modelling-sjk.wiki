@@ -1,6 +1,26 @@
-= SNOMED-CT koder for metastaser
+= Spredning av kreft (metastaser)
 
-== Fjernmetastaser  
+== Om kreft og spredning 
+
+Kreft er skader (mutasjoner) i cellens arvestoff. Cellene deler seg ukontrollert. En kreftsvulst oppstår som følge av ukontrollert opphopning av kreftceller i organet der veksten startet. 
+
+Spredning er at celler løsriver seg fra svulsten og føres med blod- og lymfebaner til andre deler av kroppen. Disse cellene kan trenge inn i vev i andre organer og danne nye svulster der. Cellene er av typen der svulsten startet. For eksempel vil en brystkreft som har spredt seg til lungene være en svulst bestående av brystkreftceller og ikke lungekreftceller. 
+
+Organer som skjelett, lever, lunge, hjerne og lymfeknuter er vanlige spredningsmål. 
+
+En spesifikk krefttype har en tendens til å spre seg til de samme organer. Dette varierer fra krefttype til krefttype. 
+
+Krefttyper som sprer seg gjennom lymfesystemet har en tendens til å metastasere til lymfeknuter i nærheten av organet. Spredning gjennom blodet kan gjerne skape metastaser i organer lengre unna. 
+
+== TNM 
+TNM-klassifisering er et system for å beskrive utbredelse av en kreftsykdom ved diagnosetidspunktet før definitiv behandling gis.
+
+TNM tar utgangpunktet i primærtumor (T), spredning til regionale lymfeknuter (N) og eventuelt spredning til organer lenger unna. I TNM systemet angir alltid *N* klassifisering av spredningen til nærmeste (regionale) lymfeknuter. Dersom det er spredning til øvrige lymfeknuter blir disse klassifisert med *M* graderingen. 
+
+
+== SNOMED-CT koder for metastaser
+
+=== Fjernmetastaser  
 
 Endelig liste 
 ```
@@ -29,7 +49,7 @@ Endelig liste
 
 ```
 
-== Utredningsmetode 
+=== Utredningsmetode 
 
 ```
 58147004	Klinisk vurdering
@@ -40,12 +60,12 @@ Endelig liste
 65801008	Reseksjon
 74964007	Annet
 69466000	Ukjent
-```` 
+``` 
 
 Reseksjon angir at noe er tatt ut med et "kuttende" instrument. Kan også benyttes for operasjonspreparat 
 
 
-=== Spesifikt sted for fjernmetastaser 
+==== Spesifikt sted for fjernmetastaser 
 
 ```
 261007001 Distant
@@ -54,10 +74,16 @@ Reseksjon angir at noe er tatt ut med et "kuttende" instrument. Kan også benytt
 MERK: Distant er en qualifier value 
 
 Tidligere var det også brukt koder som angir metastase. Disse er tatt med for historikkens skyld. 
+
 ```
 94391008	Lungemetastase
 94222008	Skjelettmetastase
 94381002	Levermetastase
 ```
 
-== 
+
+== Kilder 
+
+- https://sml.snl.no/TNM-klassifisering
+- https://kreftforeningen.no/om-kreft/hva-er-kreft/
+- https://sml.snl.no/metastase
