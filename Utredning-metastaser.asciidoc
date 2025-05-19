@@ -1,6 +1,4 @@
-= Spredning av kreft (metastaser)
-
-== Om kreft og spredning 
+= Om kreft og spredning 
 
 Kreft er skader (mutasjoner) i cellens arvestoff. Cellene deler seg ukontrollert. En kreftsvulst oppstår som følge av ukontrollert opphopning av kreftceller i organet der veksten startet. Den opprinnelige kreftsvulsten kalles ofte primærsvulst, mens de nye kreftsvulstene kalles metastaser eller sekundærsvulster.
 
@@ -17,12 +15,55 @@ TNM-klassifisering er et system for å beskrive utbredelse av en kreftsykdom ved
 
 TNM tar utgangpunktet i primærtumor (T), spredning til regionale lymfeknuter (N) og eventuelt spredning til organer lenger unna. I TNM systemet angir alltid *N* klassifisering av spredningen til nærmeste (regionale) lymfeknuter. Dersom det er spredning til øvrige lymfeknuter blir disse klassifisert med *M* graderingen. 
 
+== Modellering 
+Datamodellene for beskrivelse av kreftsykdommen med primærtumor og sekundærtumor baserer seg på arketypen problem/diagnose (https://arketyper.no/ckm/archetypes/1078.36.195[CKM]). 
+
+.Overordnet beskrivelse av arketyper og felter som brukes
+[cols="1,5,5", options="header"]
+|===
+|Kode|Navn|Beskrivelse
+2+h|openEHR-EHR-EVALUATION.problem_diagnosis.v1|Bærer av beskrivelse av hhv. primærtumor og spredning
+
+|at0002|Problem/diagnosenavn
+a|Dette er påkrevet felt i arketypen. I kreftjournal settes dette som faste SNOMED-CT koder for å klassifisere hvilken tilstand som beskrives 
+
+Primærtumor:: 55342001 Neoplastisk sykdom
+Regional lymfeknute:: 399374009	Regionale lymfeknutemetastaser
+Fjernmetastase:: 399409002	Fjernmetastase
+
+|at0009|Klinisk beskrivelse 
+| Fritekst
+
+|at0012|Anatomisk lokalisering
+| SNOMED-CT (kreftspesifikke koder)
+
+2+h|openEHR-EHR-CLUSTER.problem_qualifier.v2|Spesifisering av tilstanden 
+
+|at0102|Progresjon|at0105 I forverring 
+|at0083|Bedringsfase |at0097 Residivert
+|at0071|Forekomst| <<no.onc.tumorevent.hendelse>>
+
+2+h|openEHR-EHR-CLUSTER.problem_diagnosis_dips.v1 | Brukes for ICD10 koder av tilstanden 
+|at0001|Diagnosenavn | Kodes som ICD-10 
+|at0003|Beskrivelse| Valgfri beskrivelse av tilstanden 
+|===
+
+
+
+[no.onc.tumorevent.hendelse]
+=== Tumorevent hendelse 
+
+.no.onc.tumorevent.hendelse
+```
+01	Lokalt
+02	Regionalt
+03	Metastasert
+04	Biokjemisk
+```
+
 
 == SNOMED-CT koder for anatomiske spredningsmål 
 Listen under angir kodelisten for kroppstrukturer som er spredningsmål for kreft. 
-
-
-Listen er angitt på en form som er enkel å kopier og lime inn i Archetype Designer. 
 
 ```
 39607008	Lunge
