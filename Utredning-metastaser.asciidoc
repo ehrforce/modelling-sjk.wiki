@@ -15,6 +15,21 @@ TNM-klassifisering er et system for å beskrive utbredelse av en kreftsykdom ved
 
 TNM tar utgangpunktet i primærtumor (T), spredning til regionale lymfeknuter (N) og eventuelt spredning til organer lenger unna. I TNM systemet angir alltid *N* klassifisering av spredningen til nærmeste (regionale) lymfeknuter. Dersom det er spredning til øvrige lymfeknuter blir disse klassifisert med *M* graderingen. 
 
+== Multiple primærtumorer og multifokal tumor 
+Kreft kan inntreffe samtidig flere steder i samme organ, og samme type kreft kan oppstå primært i flere ulike organ. Dette er definisjonene på multiple primærtumorer og multifokal tumor. 
+
+Eksempel på multiple primærtumorer er for brystkreft hvor det oppdages flere svulster i samme bryst. 
+For Sarkom kan det oppstå samtidige kreftsvulster i ulike organ, men med samme morfologi. Dette kalles multifokal tumor. 
+
+Definisjonen av disse begrepene og hvordan de skal modelleres har vært en betydelig utfordring for prosjektet. Nåværende løsning tar i bruk et DIPS spesifikt CLUSTER i kombinasjon med SNOMED-CT koder for å modellere dette. 
+
+Følgende SNOMED-CT koder benyttes: 
+
+* 109359008	Multiple primærtumorer
+* 399506006	Multifokal tumor
+
+
+
 == Modellering 
 Datamodellene for beskrivelse av kreftsykdommen med primærtumor og sekundærtumor baserer seg på arketypen problem/diagnose (https://arketyper.no/ckm/archetypes/1078.36.195[CKM]). 
 
@@ -46,6 +61,11 @@ Fjernmetastase:: 399409002	Fjernmetastase
 2+h|openEHR-EHR-CLUSTER.problem_diagnosis_dips.v1 | Brukes for ICD10 koder av tilstanden 
 |at0001|Diagnosenavn | Kodes som ICD-10 
 |at0003|Beskrivelse| Valgfri beskrivelse av tilstanden 
+
+2+h|openEHR-EHR-CLUSTER.oncology_problem_details_dips.v1|Detaljer som kreftsvulsten 
+|at0001|Multiple primærtumorer | Kodes med SNOMED-CT kode
+|at0003|Multifokal tumor| Kodes med SNOMED-CT kode 
+|at0002|Beskrivelse| Valgfri beskrivelse 
 |===
 
 
