@@ -110,6 +110,7 @@ Listen under angir kodelisten for kroppstrukturer som er spredningsmål for kref
 
 Et par begrepsavklaringer for ikke-medisinere: 
 
+[horizontal]
 Peritoneum:: er det samme som bukhinnen 
 Retroperitoneal:: betyr 'det som ligger bak bukhinnen (peritoneum)'. 
 Retroperitoneum:: er rommet bak bukhinnen, mot ryggen. I dette rommet finnes blant annet hovedpulsåren (aorta) og urinlederne.
@@ -137,7 +138,9 @@ CAUTION:: Dette avviker litt fra de øvrige strukturene hvor det bare er definer
 
 
 == Utredningsmetode 
+Diagnostisering av kreftsvulster skjer gjennom ulike utredningsmetoder. Dette er data som er viktig for registrene og for vurdering av pasienten. Det benyttes SNOMED-CT koder for de ulike utredningsmetodene,og disse er listet opp her. 
 
+.Utredningsmetode for funn av kreftsvulster 
 ```
 58147004	Klinisk vurdering
 113011001	Palpasjon
@@ -162,12 +165,10 @@ Enkelte kreftsvulster kan spre seg til organer og vevsstruktur langt fra primær
 
 For å klassifisere en metastase til å være _fjernmetastase_ benyttes SNOMED-CT koden `Distant`. Dette er en kvalifikasjonsverdi. 
 
-.SNOMED-CT kode som kvalifiserer som fjernmetastsase 
+.SNOMED-CT kode som kvalifiserer som fjernmetastase
 ```
 261007001 Distant
 ```
-
-MERK: Distant er en qualifier value 
 
 === Utgåtte koder for spredning 
 
