@@ -2,7 +2,7 @@
 
 == Om kreft og spredning 
 
-Kreft er skader (mutasjoner) i cellens arvestoff. Cellene deler seg ukontrollert. En kreftsvulst oppstår som følge av ukontrollert opphopning av kreftceller i organet der veksten startet. 
+Kreft er skader (mutasjoner) i cellens arvestoff. Cellene deler seg ukontrollert. En kreftsvulst oppstår som følge av ukontrollert opphopning av kreftceller i organet der veksten startet. Den opprinnelige kreftsvulsten kalles ofte primærsvulst, mens de nye kreftsvulstene kalles metastaser eller sekundærsvulster.
 
 Spredning er at celler løsriver seg fra svulsten og føres med blod- og lymfebaner til andre deler av kroppen. Disse cellene kan trenge inn i vev i andre organer og danne nye svulster der. Cellene er av typen der svulsten startet. For eksempel vil en brystkreft som har spredt seg til lungene være en svulst bestående av brystkreftceller og ikke lungekreftceller. 
 
@@ -18,11 +18,12 @@ TNM-klassifisering er et system for å beskrive utbredelse av en kreftsykdom ved
 TNM tar utgangpunktet i primærtumor (T), spredning til regionale lymfeknuter (N) og eventuelt spredning til organer lenger unna. I TNM systemet angir alltid *N* klassifisering av spredningen til nærmeste (regionale) lymfeknuter. Dersom det er spredning til øvrige lymfeknuter blir disse klassifisert med *M* graderingen. 
 
 
-== SNOMED-CT koder for metastaser
+== SNOMED-CT koder for anatomiske spredningsmål 
+Listen under angir kodelisten for kroppstrukturer som er spredningsmål for kreft. 
 
-=== Fjernmetastaser  
 
-Endelig liste 
+Listen er angitt på en form som er enkel å kopier og lime inn i Archetype Designer. 
+
 ```
 39607008	Lunge
 113192009	Skjelett
@@ -45,9 +46,12 @@ Endelig liste
 69695003	Magesekk
 431938005	Urinveier
 74964007	Annet
-
-
 ```
+
+=== Lymfeknuter 
+Lymfesystemer har en rekke SNOMED-CT koder. For angivelse av anatomisk plassering benyttes koder som er barn av `281344002|Structure of region of lymphatic system|`. Under denne følger en inndeling av lymfesystemer for hhv. ekstremiteter, hode/hals og trunkus. 
+
+Definisjonen av en lymfeknute gjøres i SNOMED-CT med koden `59441001 |Structure of lymph node (body structure)|`. 
 
 === Utredningsmetode 
 
@@ -65,7 +69,13 @@ Endelig liste
 Reseksjon angir at noe er tatt ut med et "kuttende" instrument. Kan også benyttes for operasjonspreparat 
 
 
-==== Spesifikt sted for fjernmetastaser 
+=== Metastase og avstand fra primærtumor 
+Enkelte kreftsvulster kan spre seg til organer og vevsstruktur langt fra primærsvulsten. Disse omtales ofte som fjernmetastase. Datamodell for å uttrykke fjernmetastase kan gjøres på flere måter. Som for eksempel: 
+
+. Angivelse av anatomisk lokalisering/struktur for metastasen. Da vil det fremkomme f.eks. at det er spredning til lunge fra brystkreft. 
+. Klassifisering av metastasen slik at det fremkommer at det er fjernmetastase. 
+
+For å klassifisere en metastase til å være _fjernmetastase_ benyttes SNOMED-CT koden `Distant`. Dette er en kvalifikasjonsverdi. 
 
 ```
 261007001 Distant
@@ -73,7 +83,10 @@ Reseksjon angir at noe er tatt ut med et "kuttende" instrument. Kan også benytt
 
 MERK: Distant er en qualifier value 
 
-Tidligere var det også brukt koder som angir metastase. Disse er tatt med for historikkens skyld. 
+=== Utgåtte koder for spredning 
+Kodene under ble brukt i tidlige modeller for SJK. Disse brukes ikke lenger. Det er fordi de uttrykker to ulike forhold; både at det er spredning/metastase og det anaomiske området/strukturen. 
+
+WARNING: Brukes ikke lenger 
 
 ```
 94391008	Lungemetastase
@@ -81,6 +94,20 @@ Tidligere var det også brukt koder som angir metastase. Disse er tatt med for h
 94381002	Levermetastase
 ```
 
+== Datamodell for kreft og spredning 
+Med utgangspunkt i beskrivelsen over er det to primære datamodeller innenfor kreft og spredning. Det er beskrivelsen av primærsvulst og forekomst av metastaser/sekundærsvulster. 
+
+[options="header"]
+|===
+|Kode|Navn|Beskrivelse
+| 371480007 
+| https://browser.ihtsdotools.org/?perspective=full&conceptId1=371480007&edition=MAIN/SNOMEDCT-NO&release=&languages=no,en[Anatomic location of neoplasm] 
+| Informasjon om en observasjon av primærtumor i et spesifikt organ 
+
+|399462009 
+| https://browser.ihtsdotools.org/?perspective=full&conceptId1=399462009&edition=MAIN/SNOMEDCT-NO&release=&languages=no,en[Secondary tumor site] 
+| Informasjon om en observasjon av sekundærsvulst i et spesifikt organ 
+|===
 
 == Kilder 
 
