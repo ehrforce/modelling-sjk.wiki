@@ -135,6 +135,7 @@ I kodelisten over er det to innslag relatert til lymfeknuter:
 
 CAUTION:: Dette avviker litt fra de øvrige strukturene hvor det bare er definert en kode per struktur. Bør _aksillær lymfeknute_ flyttes til spesifikk lokalisering i datamodellen? 
 
+
 == Utredningsmetode 
 
 ```
@@ -146,12 +147,14 @@ CAUTION:: Dette avviker litt fra de øvrige strukturene hvor det bare er definer
 65801008	Reseksjon
 74964007	Annet
 69466000	Ukjent
-``` 
+```
+
 
 Reseksjon angir at noe er tatt ut med et "kuttende" instrument. Kan også benyttes for operasjonspreparat 
 
 
 == Metastase og avstand fra primærtumor 
+
 Enkelte kreftsvulster kan spre seg til organer og vevsstruktur langt fra primærsvulsten. Disse omtales ofte som fjernmetastase. Datamodell for å uttrykke fjernmetastase kan gjøres på flere måter. Som for eksempel: 
 
 . Angivelse av anatomisk lokalisering/struktur for metastasen. Da vil det fremkomme f.eks. at det er spredning til lunge fra brystkreft. 
@@ -159,6 +162,7 @@ Enkelte kreftsvulster kan spre seg til organer og vevsstruktur langt fra primær
 
 For å klassifisere en metastase til å være _fjernmetastase_ benyttes SNOMED-CT koden `Distant`. Dette er en kvalifikasjonsverdi. 
 
+.SNOMED-CT kode som kvalifiserer som fjernmetastsase 
 ```
 261007001 Distant
 ```
@@ -166,6 +170,7 @@ For å klassifisere en metastase til å være _fjernmetastase_ benyttes SNOMED-C
 MERK: Distant er en qualifier value 
 
 === Utgåtte koder for spredning 
+
 Kodene under ble brukt i tidlige modeller for SJK. Disse brukes ikke lenger. Det er fordi de uttrykker to ulike forhold; både at det er spredning/metastase og det anaomiske området/strukturen. 
 
 WARNING: Brukes ikke lenger 
