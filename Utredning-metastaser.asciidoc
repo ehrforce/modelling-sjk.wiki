@@ -31,14 +31,13 @@ Listen er angitt på en form som er enkel å kopier og lime inn i Archetype Desi
 59441001	Lymfeknuter
 68171009	Aksillær lymfeknute
 10200004	Lever
+699602007	Abdominale organer annet enn lever
 87784001	Bløtvev
 82849001	Retroperitoneum
 15425007	Peritoneum
 33840008	Periosteum
-699602007	Abdominale organer annet enn lever
 12738006	Hjerne
 14016003	Benmarg
-12738006	Hjerne
 39937001	Hud
 71616004	Muskulatur
 3120008	Pleura
@@ -48,12 +47,34 @@ Listen er angitt på en form som er enkel å kopier og lime inn i Archetype Desi
 74964007	Annet
 ```
 
+Et par begrepsavklaringer for ikke-medisinere: 
+
+Peritoneum:: er det samme som bukhinnen 
+Retroperitoneal:: betyr 'det som ligger bak bukhinnen (peritoneum)'. 
+Retroperitoneum:: er rommet bak bukhinnen, mot ryggen. I dette rommet finnes blant annet hovedpulsåren (aorta) og urinlederne.
+Periosteum:: er benhinnen, det er hinnen som kler alle knokkeloverflater og innsiden av hjerneskallen
+
+=== Avklaringer om kodene 
+
+. Mangler det noen koder her? 
+.. Nyre er f.eks. ikke tatt med 
+
+. Koden for `Abdominale organer annet enn lever` er koden for *Organ i bukhulen* og dekker også _lever_
+.. Blir dette riktig? Vi har diskutert det i prosjektet og kommet frem til at det må være slik siden de ikke finnes en kode som definerer det teksten sier. 
+
 === Lymfeknuter 
 Lymfesystemer har en rekke SNOMED-CT koder. For angivelse av anatomisk plassering benyttes koder som er barn av `281344002|Structure of region of lymphatic system|`. Under denne følger en inndeling av lymfesystemer for hhv. ekstremiteter, hode/hals og trunkus. 
 
 Definisjonen av en lymfeknute gjøres i SNOMED-CT med koden `59441001 |Structure of lymph node (body structure)|`. 
 
-=== Utredningsmetode 
+I kodelisten over er det to innslag relatert til lymfeknuter: 
+
+. 59441001| *Lymfeknuter* |
+. 68171009| *Aksillær lymfeknute* |
+
+CAUTION:: Dette avviker litt fra de øvrige strukturene hvor det bare er definert en kode per struktur. Bør _aksillær lymfeknute_ flyttes til spesifikk lokalisering i datamodellen? 
+
+== Utredningsmetode 
 
 ```
 58147004	Klinisk vurdering
@@ -69,7 +90,7 @@ Definisjonen av en lymfeknute gjøres i SNOMED-CT med koden `59441001 |Structure
 Reseksjon angir at noe er tatt ut med et "kuttende" instrument. Kan også benyttes for operasjonspreparat 
 
 
-=== Metastase og avstand fra primærtumor 
+== Metastase og avstand fra primærtumor 
 Enkelte kreftsvulster kan spre seg til organer og vevsstruktur langt fra primærsvulsten. Disse omtales ofte som fjernmetastase. Datamodell for å uttrykke fjernmetastase kan gjøres på flere måter. Som for eksempel: 
 
 . Angivelse av anatomisk lokalisering/struktur for metastasen. Da vil det fremkomme f.eks. at det er spredning til lunge fra brystkreft. 
@@ -114,3 +135,6 @@ Med utgangspunkt i beskrivelsen over er det to primære datamodeller innenfor kr
 - https://sml.snl.no/TNM-klassifisering
 - https://kreftforeningen.no/om-kreft/hva-er-kreft/
 - https://sml.snl.no/metastase
+- https://sml.snl.no/retroperitoneal
+- https://sml.snl.no/beinhinnen
+- https://sml.snl.no/bukhinnen
