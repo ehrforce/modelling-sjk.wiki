@@ -11,39 +11,93 @@ Kodeliste:: no.onk.tmn
 
 .Koder for klinisk vurdering av primærtumor
 ```
-TX	cTX
+Code	Tekst
 T0	cT0
-Tis(DIS)	cTis(DCIS)
-Tis(Paget)	cTis(Paget)
 T1	cT1
-T1mi	cT1mi
 T1a	cT1a
+T1a1	cT1a1
+T1a2	cT1a2
 T1b	cT1b
+T1b1	cT1b1
+T1b2	cT1b2
+T1b3	cT1b3
 T1	cT1c
+T11	cT1c1
+T12	cT1c2
+T13	cT1c3
+T1d	cT1d
+T1mi	cT1mi
 T2	cT2
+T2a	cT2a
+T2a1	cT2a1
+T2a2	cT2a2
+T2b	cT2b
+T2	cT2c
+T2d	cT2d
 T3	cT3
+T3a	cT3a
+T3b	cT3b
+T3	cT3c
+T3d	cT3d
+T3e	cT3e
 T4	cT4
 T4a	cT4a
 T4b	cT4b
 T4	cT4c
 T4d	cT4d
+T4e	cT4e
+TX	cTX
+Ta	cTa
+Tis	cTis
+Tis(DIS)	cTis(DCIS)
+Tis(LAMN)	cTis(LAMN)
+Tis(Paget)	cTis(Paget)
 ```
 
 .Koder for klinisk vurdering av lymfeknutemetastaser
 ```
-NX	cNX
+Code	Tekst
 N0	cN0
+N0(i+)	cN0(i+)
+N0a	cN0a
+N0b	cN0b
 N1	cN1
+N1a	cN1a
+N1b	cN1b
+N1	cN1c
+N1mi	cN1mi
 N2	cN2
+N2a	cN2a
+N2b	cN2b
+N2	cN2c
+N2mi	cN2mi
 N3	cN3
+N3a	cN3a
+N3b	cN3b
+N3	cN3c
+NX	cNX
 ```
 
 .Koder for klinisk vurdering av fjernmetastaser
 ```
+Code	Tekst
 M0	cM0
 M0(i+)	cM0(i+)
 M1	cM1
-MX	MX
+M1a	cM1a
+M1a(0)	cM1a(0)
+M1a(1)	cM1a(1)
+M1b	cM1b
+M1b(0)	cM1b(0)
+M1b(1)	cM1b(1)
+M1	cM1c
+M1(0)	cM1c(0)
+M1(1)	cM1c(1)
+M11	cM1c1
+M12	cM1c2
+M1d	cM1d
+M1d(0)	cM1d(0)
+M1d(1)	cM1d(1)
 ```
 
 == Patologisk TNM 
@@ -52,51 +106,88 @@ Kodeliste:: no.onk.tmn
 
 .Koder for patologisk vurdering av primærtumor
 ```
-TX	pTX
-T0	pT0
-Tis(DCIS)	pTis(DCIS)
-Tis(aget)	pTis(Paget)
-T1	pT1
-T1mi	pT1mi
-T1a	pT1a
-T1b	pT1b
-T1c	pT1c
-T2	pT2
-T3	pT3
-T4	pT4
-T4a	pT4a
-T4b	pT4b
-T4c	pT4c
-T4d	pT4d
-```
+Code	Tekst
+pT0	pT0
+pT1	pT1
+pT1a	pT1a
+pT1a1	pT1a1
+pT1a2	pT1a2
+pT1b	pT1b
+pT1b1	pT1b1
+pT1b2	pT1b2
+pT1b3	pT1b3
+pT1c	pT1c
+pT1c1	pT1c1
+pT1c2	pT1c2
+pT1c3	pT1c3
+pT1d	pT1d
+pT1mi	pT1mi
+pT2	pT2
+pT2a	pT2a
+pT2a1	pT2a1
+pT2a2	pT2a2
+pT2b	pT2b
+pT2c	pT2c
+pT2d	pT2d
+pT3	pT3
+pT3a	pT3a
+pT3b	pT3b
+pT3c	pT3c
+pT3d	pT3d
+pT4	pT4
+pT4a	pT4a
+pT4b	pT4b
+pT4c	pT4c
+pT4d	pT4d
+pT4e	pT4e
+pTX	pTX
+pTa	pTa
+pTis	pTis
+pTis(DCIS)	pTis(DCIS)
+pTis(LAMN)	pTis(LAMN)
+pTis(Paget)	pTis(Paget)
 
 .Koder for patologisk vurdering av lymfeknutemetastaser
 ```
-NX	pNX
-N0	pN0
-N0(i-)	pN0(i-)
-N0(i+)	pN0(i+)
-N0(mol-)	pN0(mol-)
-N0(mol+)	pN0(mol+)
-N1mi	pN1mi
-N1	pN1
-N1a	pN1a
-N1b	pN1b
-N1c	pN1c
-N2	pN2
-N2a	pN2a
-N2b	pN2b
-N3	pN3
-N3a	pN3a
-N3b	pN3b
-N3c	pN3c
+Code	Tekst
+pN0	pN0
+pN0(i+)	pN0(i+)
+pN0(mol+)	pN0(mol+)
+pN0a	pN0a
+pN1	pN1
+pN1a	pN1a
+pN1a(sn)	pN1a(sn)
+pN1b	pN1b
+pN1c	pN1c
+pN1mi	pN1mi
+pN2	pN2
+pN2a	pN2a
+pN2b	pN2b
+pN2c	pN2c
+pN2mi	pN2mi
+pN3	pN3
+pN3a	pN3a
+pN3b	pN3b
+pN3c	pN3c
+pNX	pNX
 ```
 
 .Koder for patologiske metastaser
 ```
-M0	pM0
-M1	pM1
-MX	pMX
+Code	Tekst
+pM1	pM1
+pM1a	pM1a
+pM1a(0)	pM1a(0)
+pM1a(1)	pM1a(1)
+pM1b	pM1b
+pM1b(0)	pM1b(0)
+pM1b(1)	pM1b(1)
+pM1c	pM1c
+pM1c(0)	pM1c(0)
+pM1c(1)	pM1c(1)
+pM1d	pM1d
+pM1d(0)	pM1d(0)
+pM1d(1)	pM1d(1)
 ```
 
 
