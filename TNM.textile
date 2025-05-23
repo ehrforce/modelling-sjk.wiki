@@ -11,7 +11,6 @@ Kodeliste:: no.onk.tmn
 
 .Koder for klinisk vurdering av primærtumor
 ```
-Code	Tekst
 T0	cT0
 T1	cT1
 T1a	cT1a
@@ -53,10 +52,8 @@ Tis(DIS)	cTis(DCIS)
 Tis(LAMN)	cTis(LAMN)
 Tis(Paget)	cTis(Paget)
 ```
-
 .Koder for klinisk vurdering av lymfeknutemetastaser
 ```
-Code	Tekst
 N0	cN0
 N0(i+)	cN0(i+)
 N0a	cN0a
@@ -77,10 +74,8 @@ N3b	cN3b
 N3	cN3c
 NX	cNX
 ```
-
 .Koder for klinisk vurdering av fjernmetastaser
 ```
-Code	Tekst
 M0	cM0
 M0(i+)	cM0(i+)
 M1	cM1
@@ -99,14 +94,12 @@ M1d	cM1d
 M1d(0)	cM1d(0)
 M1d(1)	cM1d(1)
 ```
-
 == Patologisk TNM 
 
 Kodeliste:: no.onk.tmn
 
 .Koder for patologisk vurdering av primærtumor
 ```
-Code	Tekst
 pT0	pT0
 pT1	pT1
 pT1a	pT1a
@@ -146,10 +139,10 @@ pTis	pTis
 pTis(DCIS)	pTis(DCIS)
 pTis(LAMN)	pTis(LAMN)
 pTis(Paget)	pTis(Paget)
+```
 
 .Koder for patologisk vurdering av lymfeknutemetastaser
 ```
-Code	Tekst
 pN0	pN0
 pN0(i+)	pN0(i+)
 pN0(mol+)	pN0(mol+)
@@ -171,10 +164,8 @@ pN3b	pN3b
 pN3c	pN3c
 pNX	pNX
 ```
-
 .Koder for patologiske metastaser
 ```
-Code	Tekst
 pM1	pM1
 pM1a	pM1a
 pM1a(0)	pM1a(0)
@@ -190,11 +181,8 @@ pM1d(0)	pM1d(0)
 pM1d(1)	pM1d(1)
 ```
 
-
 == Stadium 
-
 Kodeliste:: no.onk.tmn.stadium
-
 .Koder for stadium 
 ```
 0	Stadium 0
