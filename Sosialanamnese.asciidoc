@@ -21,7 +21,7 @@ https://arketyper.no/ckm/archetypes/1078.36.2192[Utdanningssammendrag – arkety
 .Overordnet beskrivelse av arketyper og felter som brukes
 [cols="1,5,5", options="header"]
 
-=== Utdanningssammendrag
+
 
 [cols="1,1,2,2,6", options="header"]
 |===
@@ -33,7 +33,7 @@ EVALUATION: _openEHR-EHR-EVALUATION.education_summary.v1_
 |at0002
 |0..1
 |DV_CODED_TEXT
-|Høyeste fullførte utdanningsnivå
+|Høyeste fullførte utdanningsnivå +
 * Ingen utdanning (`no.utdanningsnivaa: 0`) +
 * Grunnskole (`no.utdanningsnivaa: 1`) +
 * Videregående (`no.utdanningsnivaa: 2`) +
@@ -45,6 +45,6 @@ EVALUATION: _openEHR-EHR-EVALUATION.education_summary.v1_
 |at0028
 |0..1
 |DV_DATE_TIME
-|Sist oppdatert
-|Oppdateres når utdanning registreres eller endres i `CLUSTER.education_record` (Utdanning).
+|Sist oppdatert +
+Oppdateres når utdanning registreres eller endres i `CLUSTER.education_record` (Utdanning).
 |===
