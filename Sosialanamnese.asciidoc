@@ -1,4 +1,4 @@
-= Strukturert kreftjournal – Utdanningssammendrag
+= Strukturert kreftjournal – Sosialanamnese
 
 I Strukturert kreftjournal er det utviklet et standardisert templat for opptak av sosialanamnese.  
 Templatet består av:
