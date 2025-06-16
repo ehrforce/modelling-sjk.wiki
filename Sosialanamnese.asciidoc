@@ -61,7 +61,7 @@ Verdisettet med tilhørende forklaring i dette templatet for arbeidsstatus er:
 - Ukjent = Ukjent arbeidsstatus.
 
 
-== Modellering
+=== Modellering
 
 
 Informasjonsmodellen for registrering av arbeidssammendrag er basert på følgende arketyper:  
@@ -104,3 +104,5 @@ Varigheten av sykemeldinsperioden til individet.
 
 Ved implementering av arketypen forutsettes det at dersom en arbeidsepisode legges til eller oppdateres, vil også denne datoen oppdateres.
 |====
+
+== Samlivsstatus
