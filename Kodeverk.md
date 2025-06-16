@@ -1,1 +1,0 @@
-Lokale kodeverk som er i bruk i strukturert kreftjournal
