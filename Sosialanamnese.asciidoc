@@ -150,3 +150,43 @@ a|
 
 Datoen da samlivsstatus sist ble oppdatert.
 |====
+
+== Samlivsform
+Brukes for å registrere et individs samlivsform, dvs. om individet bor sammen med noen eller ikke.
+
+Dette templatet vil bli brukt i prosjektet Strukturert Kreftjournal under sosialanamnese.
+
+Arketypen Kartleggingsspørsmål om sosiale forhold (openEHR-EHR-OBSERVATION.social_context_screening.v1) er benyttet med spørsmål om hvilken samlivsform pasienten har. 
+
+Småtemplatet med det standardiserte verdisettet kan benyttes utenfor Strukturert kreftjournal hvor det lagres data om en pasients samlivsstatus.
+
+Verdisettet med tilhørende forklaring i dette templatet for samlivsstatus er:
+1 - Bor alene (Inkl. Alene med barn <18).
+2 - Bor med noen (Partner og eller barn >18 år, bofelleskap, venner).
+3 - Bor på institusjon/ sykehjem (Fast plass, ikke korttidsopphold. Gjelder også der egen bolig er døgnbemannet).
+9 - Ukjent
+
+Informasjonsmodellen for registrering av arbeidssammendrag er basert på følgende arketype:  
+https://arketyper.no/ckm/archetypes/1078.36.2380[Kartleggingsspørsmål om sosiale forhold – arketyper.no]
+
+=== Modellering
+.Overordnet beskrivelse av arketyper og felter som brukes
+[options="header", cols="3,3,5,5,30"]
+|====
+|NodeId|Attr.|RM Type| Name |Description
+5+a|*Kartleggingspørsmål om sosiale forhold samlivsform* + 
+OBSERVATION: _openEHR-EHR-OBSERVATION.social_context_screening.v1_
+|at0034| 0..1| DV_CODED_TEXT | Kartleggingsformål
+a|
+* Samlivsform (no.onk.sosiale_forhold: SAM)
+
+
+Fast verdi som er skjult for bruker. 
+5+a|*Spesifikt sosialt forhold* + 
+CLUSTER: _at0022_
+|at0004| 1..1| DV_CODED_TEXT | Hvilken samlivsform har pasienten?
+a|
+* Bor alene (Inkl. alene med barn <18) (no.samlivsform: 1)
+* Bor med noen (Partner og/eller med barn >18 år, bofelleskap, venner) (no.samlivsform: 2)
+* Bor på institusjon/ sykehjem (Fast plass, ikke korttidsopphold. Gjelder også der egen bolig er døgnbemannet) (no.samlivsform: 3)
+* Ukjent (no.samlivsform: 9)
