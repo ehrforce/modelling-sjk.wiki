@@ -6,6 +6,10 @@
 
 = SMÅTEMPLAT
 
+For å registrere kreftbehandling som pasienten har fått. 
+Den er laget for å registrere overordnet behandlingsdetaljer som start og stoppdato, intensjon, fullføring- og resultatstatussstatus mm. for hele behandlingsforløpet. 
+I tillegg kan man registrere hva som er hoved/primærbehandling av kreften og hva som er tilleggsbehandling (før, samtidig eller etter) til hovedbehandlingen med tilhørende detaljer. 
+
 == Metadata
 
 
