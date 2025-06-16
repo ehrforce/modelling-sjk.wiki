@@ -1,6 +1,6 @@
 :toc:
 :toc-title: Innholdsfortegnelse
-:toclevels: 2
+:toclevels: 1
 
 
 = Strukturert kreftjournal – Sosialanamnese
