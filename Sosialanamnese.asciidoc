@@ -2,6 +2,7 @@
 :toc-title: Innholdsfortegnelse
 :toclevels: 2
 
+
 = Strukturert kreftjournal – Sosialanamnese
 
 I Strukturert kreftjournal er det utviklet et standardisert templat for opptak av sosialanamnese.  
@@ -109,3 +110,43 @@ Ved implementering av arketypen forutsettes det at dersom en arbeidsepisode legg
 |====
 
 == Samlivsstatus
+
+Brukes for å registrere et individs samlivsstatus i forbindelse med prosjektet Strukturert Kreftjournal. Det er med vilje ikke brukt juridisk sivilstand da dette registreres i PAS delen av EPJ.
+
+Verdisettet for dataelementet "Samlivsstatus" er standardisert med bakgrunn i variabler fra SSB (https://www.ssb.no/klass/klassifikasjoner/19).
+
+Dette templatet vil bli brukt i prosjektet Strukturert Kreftjournal under sosialanamnese.
+
+Småtemplatet med det standardiserte verdisettet kan benyttes utenfor Strukturert kreftjournal hvor det lagres data om samlivsstatus.
+
+
+=== Modellering
+
+Informasjonsmodellen for registrering av samlivsstatus er basert på følgende arketype:  
+https://arketyper.no/ckm/archetypes/1078.36.2295[Sosialt nettverk – arketyper.no]
+
+.Overordnet beskrivelse av arketyper og felter som brukes
+[cols="1,1,2,2,6", options="header"]
+|====
+|NodeId|Attr.|RM Type| Name |Description
+5+a|*Sosialt nettverk* + 
+EVALUATION: _openEHR-EHR-EVALUATION.social_network.v1_
+|at0002| 0..1| DV_CODED_TEXT | Samlivsstatus
+a|
+* Ugift/enslig (no.samlivsstatus: 1)
+* Gift/samboer/registrert partner (no.samlivsstatus: 2)
+* Enke/enkemann/gjenlevende partner eller samboer (no.samlivsstatus: 3)
+* Skilt/separert (no.samlivsstatus: 4)
+* Ukjent (no.samlivsstatus: 9)
+
+
+Verdisettet for dataelementet "Samlivsstatus" er standardisert med bakgrunn i variabler fra SSB (https://www.ssb.no/klass/klassifikasjoner/19).
+
+|at0018| 0..1| DV_TEXT | Kommentar
+a|
+|at0011| 0..1| DV_DATE_TIME | Sist oppdatert
+|
+
+
+Datoen da samlivsstatus sist ble oppdatert.
+|====
