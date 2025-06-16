@@ -18,6 +18,7 @@ Lokale kodeverk som er i bruk i strukturert kreftjournal
 |no.onk.kart.tidligere_komplikasjoner_kreftbehandling |1 |Baseline
 |no.onk.kart.tidligere_komplikasjoner_kreftbehandling |2 |Under behandling
 |no.onk.screening.problem |kom |Komorbiditet
+|no.onk.sosiale_forhold |SAM |Samlivsform
 |===
 
 = Predisponerende tilstander
