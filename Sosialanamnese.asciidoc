@@ -27,13 +27,14 @@ EVALUATION: _openEHR-EHR-EVALUATION.education_summary.v1_
 |at0002
 |0..1
 |DV_CODED_TEXT
-|**Høyeste fullførte utdanningsnivå** +
-* Ingen utdanning (`no.utdanningsnivaa: 0`) +
-* Grunnskole (`no.utdanningsnivaa: 1`) +
-* Videregående (`no.utdanningsnivaa: 2`) +
-* Universitet/Høyskole < 4 år (`no.utdanningsnivaa: 3`) +
-* Universitet/Høyskole ≥ 4 år (`no.utdanningsnivaa: 4`) +
-* Ukjent (`no.utdanningsnivaa: 9`)
+|Høyeste fullførte utdanningsnivå 
+a|
+* Ingen utdanning (no.utdanningsnivaa: 0) +
+* Grunnskole (no.utdanningsnivaa: 1) +
+* Videregående (no.utdanningsnivaa: 2) +
+* Universitet/Høyskole < 4 år (no.utdanningsnivaa: 3) +
+* Universitet/Høyskole ≥ 4 år (no.utdanningsnivaa: 4) +
+* Ukjent (no.utdanningsnivaa: 9)
 |
 |at0028
 |0..1
