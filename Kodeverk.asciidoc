@@ -19,3 +19,20 @@ Lokale kodeverk som er i bruk i strukturert kreftjournal
 |no.onk.kart.tidligere_komplikasjoner_kreftbehandling |2 |Under behandling
 |no.onk.screening.problem |kom |Komorbiditet
 |===
+
+= Predisponerende tilstander
+
+[cols="3*", options="header"]
+|===
+|Kodeliste |Kode |Beskrivelse
+
+|ORPHA |636 |Neurofibromatose
+|ORPHA |357027 |Retinoblastom
+|ORPHA |321 |Multiple osteokondromer (MO)
+|ORPHA |296 |Olliers sykdom
+|ORPHA |139411 |Carneys triade
+|ORPHA |524 |Li-Fraumenis syndrom
+|ORPHA |163634 |Maffuccis syndrom
+|ORPHA |2801 |Pagets sykdom
+|ORPHA |201 |Cowdens syndrom
+|===
