@@ -264,3 +264,4 @@ a|
 * at0027 -> Ukjent 
 |====
 
+== Fritekst relatert til sosialanamnese
