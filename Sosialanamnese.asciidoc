@@ -166,13 +166,16 @@ Verdisettet med tilhørende forklaring i dette templatet for samlivsstatus er:
 3 - Bor på institusjon/ sykehjem (Fast plass, ikke korttidsopphold. Gjelder også der egen bolig er døgnbemannet).
 9 - Ukjent
 
-Informasjonsmodellen for registrering av arbeidssammendrag er basert på følgende arketype:  
-https://arketyper.no/ckm/archetypes/1078.36.2380[Kartleggingsspørsmål om sosiale forhold – arketyper.no]
-|====
+
+
 
 === Modellering
+
+Informasjonsmodellen for registrering av samlivsform er basert på følgende arketype:  
+https://arketyper.no/ckm/archetypes/1078.36.2380[Kartleggingsspørsmål om sosiale forhold – arketyper.no]
+
 .Overordnet beskrivelse av arketyper og felter som brukes
-[options="header", cols="3,3,5,5,30"]
+[cols="1,1,2,2,6", options="header"]
 |====
 |NodeId|Attr.|RM Type| Name |Description
 5+a|*Kartleggingspørsmål om sosiale forhold samlivsform* + 
@@ -191,7 +194,7 @@ a|
 * Bor med noen (Partner og/eller med barn >18 år, bofelleskap, venner) (no.samlivsform: 2)
 * Bor på institusjon/ sykehjem (Fast plass, ikke korttidsopphold. Gjelder også der egen bolig er døgnbemannet) (no.samlivsform: 3)
 * Ukjent (no.samlivsform: 9)
-
+|====
 == Omsorgsansvar_kartlegging
 Brukes for å registrere kartleggingsspørsmål om et individ har ansvar/omsorg for mindreårige barn og andre individer over 18 år i forbindelse med prosjektet Strukturert Kreftjournal.
 
@@ -202,8 +205,12 @@ Arketypen Kartleggingsspørsmål om sosiale forhold (openEHR-EHR-OBSERVATION.soc
 Småtemplatet med det standardiserte verdisettet kan benyttes utenfor Strukturert kreftjournal hvor det lagres data om kartleggingsspørsmål om omsorgsansvar.
 
 === Modellering
+
+Informasjonsmodellen for registrering av omsorgsansvar_kartlegging er basert på følgende arketype:  
+https://arketyper.no/ckm/archetypes/1078.36.2380[Kartleggingsspørsmål om sosiale forhold – arketyper.no]
+
 .Overordnet beskrivelse av arketyper og felter som brukes
-[options="header", cols="3,3,5,5,30"]
+[cols="1,1,2,2,6", options="header"]
 |====
 |NodeId|Attr.|RM Type| Name |Description
 5+a|*Kartlegging omsorgsansvar* + 
