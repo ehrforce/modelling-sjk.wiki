@@ -5,43 +5,16 @@
 = BEHANDLINGSOPPSUMMERING
 
 = SMÅTEMPLAT
-== Oncology-treatment-summary 
 
 == Metadata
 
 
-TemplateId:: Oncology-treatment-summary_v02
+TemplateId:: Behandlingsoppsummering_02
 
+Archetype:: openEHR-EHR-SECTION.adhoc.v1
 
-Archetype:: openEHR-EHR-COMPOSITION.report.v1
+== Behandlingsoppsummering
 
-
-
-// Not supported rmType COMPOSITION
-== EVENT_CONTEXT
-[options="header", cols="3,3,5,5,30"]
-|====
-|NodeId|Attr.|RM Type| Name |Description
-5+a|*EVENT_CONTEXT* + 
-EVENT_CONTEXT: __
-|at0002| 0..1| DV_TEXT | Rapport ID
-a|
-|at0005| 0..1| DV_TEXT | Status
-a|
-5+a|*Template versjonsinformasjon* + 
-CLUSTER: _openEHR-EHR-CLUSTER.template_semver_dips.v1_
-|at0001| 0..1| DV_CODED_TEXT | Navn
-a|
-* Onkologi behandlingsoppsummering (no.dips.oncology: TM11)
-5+a|*Semver* + 
-CLUSTER: _at0003_
-|at0004| 0..1| DV_COUNT | Major
-|
-|at0005| 0..1| DV_COUNT | Minor
-|
-|at0006| 0..1| DV_COUNT | Patch
-|
-|====
 == Overordnet behandlingdetaljer
 [options="header", cols="3,3,5,5,30"]
 |====
