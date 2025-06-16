@@ -19,6 +19,9 @@ Lokale kodeverk som er i bruk i strukturert kreftjournal
 |no.onk.kart.tidligere_komplikasjoner_kreftbehandling |2 |Under behandling
 |no.onk.screening.problem |kom |Komorbiditet
 |no.onk.sosiale_forhold |SAM |Samlivsform
+|no.onk.sosiale_forhold |OA|Kartlegging av om individet har omsorgsansvar
+|no.onk.sosiale_forhold |BPU18|Barn som pårørende
+|no.onk.sosiale_forhold |O18|Ansvarlig for barn/andre over 18 år
 |===
 
 
