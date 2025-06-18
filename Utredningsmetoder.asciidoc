@@ -1,0 +1,18 @@
+
+
+
+[cols="1,2", options="header"]
+|===
+|Kode        |Begrep
+
+|58147004    |Klinisk vurdering
+|113011001   |Palpasjon
+|363679005   |Bildediagnostikk / Radiologi
+|116147009   |Cytologi
+|86273004    |Biopsi
+|65801008    |Reseksjon
+|74964007    |Annet
+|69466000    |Ukjent
+|387713003   |Operasjonspreparat
+|450436003   |PET-CT
+|===
