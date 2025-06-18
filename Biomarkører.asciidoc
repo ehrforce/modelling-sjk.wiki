@@ -1,0 +1,159 @@
+== Undersøkelsesnavn
+
+[cols="2,1,2,2,1", options="header"]
+|===
+|Undersøkelsesnavn |Type biomarkør |Kode |Navn |Kodeverk
+
+|Genetisk analyse |Genetikk |405824009 |Genetic test (procedure) |SNOMED-CT
+|Kjemisk analyse (kvalitativ og kvantativ) |Biokjemisk markør |9336009 |Chemical test, qualitative and quantitative (procedure) |SNOMED-CT
+|===
+== Prøvemateriale
+[cols="1,2,3,1", options="header"]
+|===
+|Kode |Navn |SNOMED-CT navn |Kodeverk
+
+|48469005 |cytologic material |Cytologic material (specimen) |SNOMED-CT
+|119376003 |vevsprøve |Tissue specimen (specimen) |SNOMED-CT
+|119295008 |aspirat |Specimen obtained by aspiration (specimen) |SNOMED-CT
+|119297000 |blodprøve |Blood specimen (specimen) |SNOMED-CT
+|258450006 |spinalvæskeprøve |Cerebrospinal fluid specimen (specimen) |SNOMED-CT
+|122575003 |urinprøve |Urine specimen (specimen) |SNOMED-CT
+|119339001 |avføringsprøve |Stool specimen (specimen) |SNOMED-CT
+|119359002 |benmargsprøve |Bone marrow specimen (specimen) |SNOMED-CT
+|119395005 |cervixprøve |Specimen from uterine cervix (specimen) |SNOMED-CT
+|168145009 |lymfe |Lymph specimen (specimen) |SNOMED-CT
+
+|===
+
+
+
+== Biokjemiske tumormarkører
+
+[cols="1,2,4,1", options="header"]
+|===
+|Kode |Navn |System |Kodeverk
+|NPU19766 |P-Alfa-føtoprotein (AFP) |P—Alpha-fetoprotein; mass c. = ? µg/L |NLK
+|NPU19857 |P-Beta-2-mikroglobulin |P—beta-2-Microglobulin; mass c. = ? mg/L |NLK
+|NPU01449 |P-CA 15-3 |P—Cancer antigen 15-3; arb.subst.c.(proc.) = ? (p.d.u.) |NLK
+|NPU18371 |P-CA 72-4 |P—Cancer-antigen 72-4; arb.subst.c.(proc.) = ? (p.d.u.) |NLK
+|NPU01448 |P-CA125 |P—Cancer antigen 125; arb.subst.c.(proc.) = ? (p.d.u.) |NLK
+|NPU01450 |P-CA19-9 |P—Cancer antigen 19-9; arb.subst.c.(proc.) = ? (p.d.u.) |NLK
+|NPU19719 |P-CEA |P—Carcinoembryonic antigen; mass c. = ? µg/L |NLK
+|NPU19579 |P-hCG+beta-kjede |P—Choriogonadotropin+beta-chain; arb.subst.c.(IS 75/589; proc.) = ? IU/L |NLK
+|NPU27710 |P-Humant epididymis-protein 4 |P—WAP four-disulfide core domain protein 2; subst.c. = ? pmol/L |NLK
+|NOR25792 |P-IL2R |P—Interleukin 2 receptor; arb.subst.c. = ? U/mL |NLK
+|NPU18168 |P-IL2R |P—Interleukin 2 receptor; arb.subst.c.(proc.) = ? (p.d.u.) |NLK
+|NPU01439 |P-Kalsitonin |P—Calcitonin; subst.c. = ? pmol/L |NLK
+|NPU26902 |P-Kromogranin A |P—Chromogranin A; subst.c. = ? nmol/L |NLK
+|NPU19658 |P-LD |P—L-Lactate dehydrogenase; cat.c.(IFCC 2002) = ? U/L |NLK
+|NOR15022 |P-Muc1 |P—Mucin-1; arb.subtst.c.(proc.) = ? x 10^3 U/L |NLK
+|NPU19868 |P-NSE |P—Neuron specific enolase; mass c.(proc.) = ? µg/L |NLK
+|NPU27341 |P-Pro-GRP |P—Pro-gastrin-releasing peptide(31-98); mass c. = ? ng/L |NLK
+|NPU08669 |P-PSA |P—Prostate-specific antigen; mass c. = ? µg/L |NLK
+|NPU12534 |P-PSA, fritt |P—Prostate-specific antigen(free); mass c. = ? µg/L |NLK
+|NPU03028 |P-PTH |P—Parathyroid hormone; subst.c. = ? pmol/L |NLK
+|NPU19781 |P-S100B, Gliacell protein |P—Protein S100-B; mass c. = ? µg/L |NLK
+|NPU19916 |P-Tyreoglobulin |P—Thyroglobulin; mass c. = ? µg/L |NLK
+|NPU54011 |Sp-Alfa-føtoprotein (AFP) |Csf—Alpha-fetoprotein; mass c. = ? µg/L |NLK
+|NPU04660 |Sp-Beta-2-mikroglobulin |Csf—Beta-globulin; mass c. = ? mg/L |NLK
+|NPU62958 |Sp-CEA |Csf—Carcinoembryonic antigen; mass c. = ? µg/L |NLK
+|NOR15004 |Sp-hCG beta-kjede |Csf—Choriogonadotropin beta-chain; subst.c. = ? U/L |NLK
+|NPU59439 |Sp-IL2R |Csf—Interleukin 2 receptor; arb.subst.c.(proc.) = ? (p.d.u.) |NLK
+|NPU21720 |Sp-NSE |Csf—Neuron specific enolase; mass c.(proc.) = ? µg/L |NLK
+|NPU19780 |Sp-S100B, Gliacell protein |Csf—Protein S100-B; mass c. = ? µg/L |NLK
+|===
+
+== Genetiske tumormarkører
+
+
+[cols="2,4,1", options="header"]
+|===
+|Kode |Symbol/navn |Kodeverk
+|HGNC:24046 |13q14.2 (ARL11) |HGNC
+|HGNC:583 |APC |HGNC
+|HGNC:795 |ATM |HGNC
+|HGNC:950 |BAP1 |HGNC
+|HGNC:952 |BARD1 |HGNC
+|HGNC:1076 |BMPR1A |HGNC
+|HGNC:1097 |BRAF |HGNC
+|HGNC:1100 |BRCA1 |HGNC
+|HGNC:1101 |BRCA2 |HGNC
+|HGNC:20473 |BRIP1 |HGNC
+|HGNC:16783 |CDC73 |HGNC
+|HGNC:1748 |CDH1 |HGNC
+|HGNC:1773 |CDK4 |HGNC
+|HGNC:1785 |CDKN1B |HGNC
+|HGNC:1787 |CDKN2A |HGNC
+|HGNC:16627 |CHEK2 |HGNC
+|HGNC:2509 |CTNNA1 |HGNC
+|HGNC:2514 |CTNNB1 |HGNC
+|HGNC:17098 |DICER1 |HGNC
+|HGNC:3236 |EGFR |HGNC
+|HGNC:11529 |EPCAM |HGNC
+|HGNC:3700 |FH |HGNC
+|HGNC:27310 |FLCN (Birt‑Hogg‑Dubé syndrom) |HGNC
+|HGNC:1092 |FOXL2 |HGNC
+|HGNC:2001 |GREM1 |HGNC
+|HGNC:4764 |H3‑3A |HGNC
+|HGNC:20503 |H3C14 |HGNC
+|HGNC:4776 |H3C2 |HGNC
+|HGNC:4768 |H3C3 |HGNC
+|HGNC:5112 |HOXB13 |HGNC
+|HGNC:11582 |HRD status |HGNC
+|HGNC:5382 |IDH1 |HGNC
+|HGNC:5383 |IDH2 |HGNC
+|HGNC:6342 |KIT |HGNC
+|HGNC:6407 |KRAS |HGNC
+|HGNC:6913 |MAX |HGNC
+|HGNC:7010 |MEN1 |HGNC
+|HGNC:7029 |MET |HGNC
+|HGNC:7059 |MGMT‑metylering |HGNC
+|HGNC:7105 |MITF |HGNC
+|HGNC:7127 |MLH1 |HGNC
+|HGNC:7325 |MSH2 |HGNC
+|HGNC:7326 |MSH3 |HGNC
+|HGNC:7329 |MSH6 |HGNC
+|HGNC:7527 |MUTYH |HGNC
+|HGNC:7652 |NBN |HGNC
+|HGNC:7765 |NF1 |HGNC
+|HGNC:7989 |NRAS |HGNC
+|HGNC:8028 |NTHL1 |HGNC
+|HGNC:8031 |NTRK1 |HGNC
+|HGNC:8032 |NTRK2 |HGNC
+|HGNC:8033 |NTRK3 |HGNC
+|HGNC:26144 |PALB2 |HGNC
+|HGNC:8803 |PDGFRA |HGNC
+|HGNC:9122 |PMS2 |HGNC
+|HGNC:9175 |POLD1 |HGNC
+|HGNC:9177 |POLE |HGNC
+|HGNC:17284 |POT1 |HGNC
+|HGNC:9388 |PRKAR1A |HGNC
+|HGNC:9475 |PRSS1 |HGNC
+|HGNC:9588 |PTEN |HGNC
+|HGNC:9820 |RAD51C |HGNC
+|HGNC:9823 |RAD51D |HGNC
+|HGNC:9884 |RB1 |HGNC
+|HGNC:9967 |RET |HGNC
+|HGNC:18505 |RNF43 |HGNC
+|HGNC:10680 |SDHA |HGNC
+|HGNC:26034 |SDHAF2 |HGNC
+|HGNC:10681 |SDHB |HGNC
+|HGNC:10682 |SDHC |HGNC
+|HGNC:10683 |SDHD |HGNC
+|HGNC:6769 |SMAD3 |HGNC
+|HGNC:6770 |SMAD4 |HGNC
+|HGNC:11100 |SMARCA4 |HGNC
+|HGNC:11103 |SMARCB1 |HGNC
+|HGNC:11244 |SPINK1 |HGNC
+|HGNC:11389 |STK11 |HGNC
+|HGNC:11730 |TERT |HGNC
+|HGNC:26038 |TMEM127 |HGNC
+|HGNC:11998 |TP53 |HGNC
+|HGNC:12362 |TSC1 |HGNC
+|HGNC:12363 |TSC2 |HGNC
+|HGNC:12687 |VHL |HGNC
+|HGNC:12796 |WT1 |HGNC
+|HGNC:3467 |ER (østrogenreseptor) |HGNC
+|HGNC:8910 |PR (progesteron‑reseptor) |HGNC
+|HGNC:17635 |PD‑L1 (CD274) |HGNC
+
