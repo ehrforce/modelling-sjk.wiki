@@ -156,4 +156,21 @@
 |HGNC:3467 |ER (østrogenreseptor) |HGNC
 |HGNC:8910 |PR (progesteron‑reseptor) |HGNC
 |HGNC:17635 |PD‑L1 (CD274) |HGNC
+|P31070 |Imprintundersøkelse |NORPAT
+|P36555 |HER2 (ICH) |NORPAT
+|P33760 |In situ hybridisering (metode, brukes for å skille HER2 ICH og ISH) |NORPAT
+|1255078008 |Ki‑67 (proliferasjonsmarkør) |SNOMED‑CT
+|===
+
+== Koder for direkte svaralternativer for biomarkører bryst
+[cols="1,2,1", options="header"]
+|===
+|Kode |Navn |Kodeverk
+
+|F29601 |HER2 negativ (0) |NORPAT
+|F29602 |HER2 usikker/borderline (1+2+) |NORPAT
+|F29603 |HER2 positiv (3+) |NORPAT
+|F29605 |HER2 positiv ved ISH |NORPAT
+|F29604 |HER2 negativ ved ISH |NORPAT
+|===
 
