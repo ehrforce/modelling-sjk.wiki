@@ -781,7 +781,7 @@ Kodeverk: `SNOMED-CT`
 |74964007      |Annen behandling
 |===
 
-== Tilleggsbehandling (i forhold til hovedbehandling)
+== Tilleggsbehandling (i forhold til hovedbehandling) - kun i MDT referat
 Kodeverk: `MDT-Execution-SecondaryTreatment`
 
 [cols="1,3", options="header"]
