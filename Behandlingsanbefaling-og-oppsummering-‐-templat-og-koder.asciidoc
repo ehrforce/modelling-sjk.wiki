@@ -801,3 +801,26 @@ Kodeverk: `MDT-Execution-SecondaryTreatment`
 |373818007 |Ingen kreftbehandling, aktiv oppfølging 
 |182992009 |Ferdig behandlet
 |===
+== Treatment line
+Kodeverk: `SNOMED-CT`
+
+[cols="1,3", options="header"]
+|===
+|Kode |Beskrivelse
+|708255002 |First line treatment
+|708256001 |Second line treatment
+|708257005 |Third line treatment
+|===
+
+== Klinisk indikasjon for behandling
+Kodeverk: `SNOMED-CT`
+
+[cols="1,3", options="header"]
+|===
+|Kode |Beskrivelse
+|372087000 |Primær malign tumor (disorder)
+|1259237005 |Residiv av malign tumor (disorder)
+|128462008 |Metastase malign tumor (disorder)
+|35688006 |Komplikasjon av medisinsk behandling (disorder)
+|74964007 |Annen (qualifier value)
+|===
