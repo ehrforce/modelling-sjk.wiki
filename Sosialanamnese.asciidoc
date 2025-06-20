@@ -265,3 +265,24 @@ a|
 |====
 
 == Fritekst relatert til sosialanamnese
+
+=== Modellering
+
+Informasjonsmodellen for registrering av Fritekst relatert til sosialanamnese er basert på følgende arketype:  
+https://arketyper.no/ckm/archetypes/1078.36.1999[Tidfestet fritekst – arketyper.no]
+
+.Overordnet beskrivelse av arketyper og felter som brukes
+[cols="1,1,2,2,6", options="header"]
+|====
+|NodeId|Attr.|RM Type| Name |Description
+5+a|*Fritekst relatert til sosial anamnese* + 
+OBSERVATION: _openEHR-EHR-OBSERVATION.progress_note.v1_
+Skal ikke være med i eksport til register. 
+|at0004| 0..1| DV_TEXT | Fritekst relatert til sosial anamnese
+a|
+5+a|*Semistrukturert metadata dips* + 
+CLUSTER: _openEHR-EHR-CLUSTER.semistrukturert_metadata_dips.v1_
+|at0001| 0..1| DV_CODED_TEXT | Klassifisering av informasjon
+a|
+* Sosial anamnese (no.dips.Freetext.Classification: 01-Oncology-Sosial-anamnese)
+|====
