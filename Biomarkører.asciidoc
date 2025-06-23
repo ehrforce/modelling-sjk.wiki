@@ -174,3 +174,42 @@
 |F29604 |HER2 negativ ved ISH |NORPAT
 |===
 
+
+== Biokjemiske koder - brukt i script 
+
+
+[source,json]
+----
+[
+  ["NPU19766", "P-Alfa-føtoprotein (AFP)", "µg/L"],
+  ["NPU19857", "P-Beta-2-mikroglobulin", "mg/L"],
+  ["NPU01449", "P-CA 15-3", "(p.d.u.)"],
+  ["NPU18371", "P-CA 72-4", "(p.d.u.)"],
+  ["NPU01448", "P-CA125", "(p.d.u.)"],
+  ["NPU01450", "P-CA19-9", "(p.d.u.)"],
+  ["NPU19719", "P-CEA", "µg/L"],
+  ["NPU19579", "P-hCG+beta-kjede", "IU/L"],
+  ["NPU27710", "P-Humant epididymis-protein 4", "pmol/L"],
+  ["NOR25792", "P-IL2R", "U/mL"],
+  ["NPU18168", "P-IL2R", "(p.d.u.)"],
+  ["NPU01439", "P-Kalsitonin", "pmol/L"],
+  ["NPU26902", "P-Kromogranin A", "nmol/L"],
+  ["NPU19658", "P-LD", "U/L"],
+  ["NOR15022", "P-Muc1", "x 10^3 U/L"],
+  ["NPU19868", "P-NSE", "µg/L"],
+  ["NPU27341", "P-Pro-GRP", "ng/L"],
+  ["NPU08669", "P-PSA", "µg/L"],
+  ["NPU12534", "P-PSA, fritt", "µg/L"],
+  ["NPU03028", "P-PTH", "pmol/L"],
+  ["NPU19781", "P-S100B, Gliacell protein", "µg/L"],
+  ["NPU19916", "P-Tyreoglobulin", "µg/L"],
+  ["NPU54011", "Sp-Alfa-føtoprotein (AFP)", "µg/L"],
+  ["NPU04660", "Sp-Beta-2-mikroglobulin", "mg/L"],
+  ["NPU62958", "Sp-CEA", "µg/L"],
+  ["NOR15004", "Sp-hCG beta-kjede", "U/L"],
+  ["NPU59439", "Sp-IL2R", "(p.d.u.)"],
+  ["NPU21720", "Sp-NSE", "µg/L"],
+  ["NPU19780", "Sp-S100B, Gliacell protein", "µg/L"],
+]
+
+----
