@@ -206,10 +206,12 @@
   ["NPU54011", "Sp-Alfa-føtoprotein (AFP)", "µg/L"],
   ["NPU04660", "Sp-Beta-2-mikroglobulin", "mg/L"],
   ["NPU62958", "Sp-CEA", "µg/L"],
-  ["NOR15004", "Sp-hCG beta-kjede", "U/L"],
+  ["NPU01580", "Sp-hCG beta-kjede", "U/L"],
   ["NPU59439", "Sp-IL2R", "(p.d.u.)"],
   ["NPU21720", "Sp-NSE", "µg/L"],
   ["NPU19780", "Sp-S100B, Gliacell protein", "µg/L"],
 ]
 
 ----
+
+WARNING:: Koden `NOR15004` for  _Sp-hCG beta-kjede_ finnes ikke. Endret til kode:  `NPU01580`
