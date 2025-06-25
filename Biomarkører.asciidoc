@@ -212,4 +212,3 @@
 
 ----
 
-WARNING:: Koden `NOR15004` for  _Sp-hCG beta-kjede_ finnes ikke. Endret til kode:  `NPU01580`
