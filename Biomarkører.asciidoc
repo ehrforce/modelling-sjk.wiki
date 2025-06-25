@@ -34,15 +34,13 @@
 |Kode |Navn |System |Kodeverk
 |NPU19766 |P-Alfa-føtoprotein (AFP) |P—Alpha-fetoprotein; mass c. = ? µg/L |NLK
 |NPU19857 |P-Beta-2-mikroglobulin |P—beta-2-Microglobulin; mass c. = ? mg/L |NLK
-|NPU01449 |P-CA 15-3 |P—Cancer antigen 15-3; arb.subst.c.(proc.) = ? (p.d.u.) |NLK
 |NPU18371 |P-CA 72-4 |P—Cancer-antigen 72-4; arb.subst.c.(proc.) = ? (p.d.u.) |NLK
 |NPU01448 |P-CA125 |P—Cancer antigen 125; arb.subst.c.(proc.) = ? (p.d.u.) |NLK
 |NPU01450 |P-CA19-9 |P—Cancer antigen 19-9; arb.subst.c.(proc.) = ? (p.d.u.) |NLK
 |NPU19719 |P-CEA |P—Carcinoembryonic antigen; mass c. = ? µg/L |NLK
 |NPU19579 |P-hCG+beta-kjede |P—Choriogonadotropin+beta-chain; arb.subst.c.(IS 75/589; proc.) = ? IU/L |NLK
-|NPU27710 |P-Humant epididymis-protein 4 |P—WAP four-disulfide core domain protein 2; subst.c. = ? pmol/L |NLK
+|NPU27710 |P-Humant epididymis-protein 4 (HE4) |P—WAP four-disulfide core domain protein 2; subst.c. = ? pmol/L |NLK
 |NOR25792 |P-IL2R |P—Interleukin 2 receptor; arb.subst.c. = ? U/mL |NLK
-|NPU18168 |P-IL2R |P—Interleukin 2 receptor; arb.subst.c.(proc.) = ? (p.d.u.) |NLK
 |NPU01439 |P-Kalsitonin |P—Calcitonin; subst.c. = ? pmol/L |NLK
 |NPU26902 |P-Kromogranin A |P—Chromogranin A; subst.c. = ? nmol/L |NLK
 |NPU19658 |P-LD |P—L-Lactate dehydrogenase; cat.c.(IFCC 2002) = ? U/L |NLK
@@ -57,7 +55,7 @@
 |NPU54011 |Sp-Alfa-føtoprotein (AFP) |Csf—Alpha-fetoprotein; mass c. = ? µg/L |NLK
 |NPU04660 |Sp-Beta-2-mikroglobulin |Csf—Beta-globulin; mass c. = ? mg/L |NLK
 |NPU62958 |Sp-CEA |Csf—Carcinoembryonic antigen; mass c. = ? µg/L |NLK
-|NOR15004 |Sp-hCG beta-kjede |Csf—Choriogonadotropin beta-chain; subst.c. = ? U/L |NLK
+|NOR15004 |Sp-hCG |Csf—Chorionic Gonadotropin; arb.subst.c.(IS 75/589; proc.) = ? IU/L |NLK
 |NPU59439 |Sp-IL2R |Csf—Interleukin 2 receptor; arb.subst.c.(proc.) = ? (p.d.u.) |NLK
 |NPU21720 |Sp-NSE |Csf—Neuron specific enolase; mass c.(proc.) = ? µg/L |NLK
 |NPU19780 |Sp-S100B, Gliacell protein |Csf—Protein S100-B; mass c. = ? µg/L |NLK
