@@ -1,0 +1,385 @@
+:toc:
+:toc-title: Innholdsfortegnelse
+:toclevels: 4
+
+= Kodeverk for TNM og Stadium
+
+=== Informasjon om bruk
+
+I det følgende listes opp kodelister og koder som benyttes for TNM-klassifisering og stadiuminndeling for prosjektet.
+
+Kodene er listet opp slik at de skal være mulig å kopiere og lime inn i Archetype Designer.
+
+
+== Klinisk TNM (cTNM)
+
+Kodeliste:: no.onk.tmn
+
+==== Koder for klinisk vurdering av primærtumor (cT)
+```
+T0	cT0
+T1	cT1
+T1a	cT1a
+T1a1	cT1a1
+T1a2	cT1a2
+T1b	cT1b
+T1b1	cT1b1
+T1b2	cT1b2
+T1b3	cT1b3
+T1c	cT1c
+T1c1	cT1c1
+T1c2	cT1c2
+T1c3	cT1c3
+T1d	cT1d
+T1mi	cT1mi
+T2	cT2
+T2a	cT2a
+T2a1	cT2a1
+T2a2	cT2a2
+T2b	cT2b
+T2c	cT2c
+T2d	cT2d
+T3	cT3
+T3a	cT3a
+T3b	cT3b
+T3c	cT3c
+T3d	cT3d
+T3e	cT3e
+T4	cT4
+T4a	cT4a
+T4b	cT4b
+T4c	cT4c
+T4d	cT4d
+T4e	cT4e
+TX	cTX
+Ta	cTa
+Tis	cTis
+Tis(DIS)	cTis(DCIS)
+Tis(LAMN)	cTis(LAMN)
+Tis(Paget)	cTis(Paget)
+```
+
+==== Koder for klinisk vurdering av lymfeknutemetastaser (cN)
+```
+N0	cN0
+N0(i+)	cN0(i+)
+N0a	cN0a
+N0b	cN0b
+N1	cN1
+N1a	cN1a
+N1b	cN1b
+N1c	cN1c
+N1mi	cN1mi
+N2	cN2
+N2a	cN2a
+N2b	cN2b
+N2c	cN2c
+N2mi	cN2mi
+N3	cN3
+N3a	cN3a
+N3b	cN3b
+N3c	cN3c
+NX	cNX
+```
+
+==== Koder for klinisk vurdering av fjernmetastaser (cM)
+```
+M0	cM0
+M0(i+)	cM0(i+)
+M1	cM1
+M1a	cM1a
+M1a(0)	cM1a(0)
+M1a(1)	cM1a(1)
+M1b	cM1b
+M1b(0)	cM1b(0)
+M1b(1)	cM1b(1)
+M1c	cM1c
+M1c(0)	cM1c(0)
+M1c(1)	cM1c(1)
+M1c1	cM1c1
+M1c2	cM1c2
+M1d	cM1d
+M1d(0)	cM1d(0)
+M1d(1)	cM1d(1)
+```
+
+== Patologisk TNM (pTNM)
+
+Kodeliste:: no.onk.tmn
+
+==== Koder for patologisk vurdering av primærtumor (pT)
+```
+pT0	pT0
+pT1	pT1
+pT1a	pT1a
+pT1a1	pT1a1
+pT1a2	pT1a2
+pT1b	pT1b
+pT1b1	pT1b1
+pT1b2	pT1b2
+pT1b3	pT1b3
+pT1c	pT1c
+pT1c1	pT1c1
+pT1c2	pT1c2
+pT1c3	pT1c3
+pT1d	pT1d
+pT1mi	pT1mi
+pT2	pT2
+pT2a	pT2a
+pT2a1	pT2a1
+pT2a2	pT2a2
+pT2b	pT2b
+pT2c	pT2c
+pT2d	pT2d
+pT3	pT3
+pT3a	pT3a
+pT3b	pT3b
+pT3c	pT3c
+pT3d	pT3d
+pT4	pT4
+pT4a	pT4a
+pT4b	pT4b
+pT4c	pT4c
+pT4d	pT4d
+pT4e	pT4e
+pTX	pTX
+pTa	pTa
+pTis	pTis
+pTis(DCIS)	pTis(DCIS)
+pTis(LAMN)	pTis(LAMN)
+pTis(Paget)	pTis(Paget)
+```
+
+==== Koder for patologisk vurdering av lymfeknutemetastaser (pN)
+```
+pN0	pN0
+pN0(i+)	pN0(i+)
+pN0(mol+)	pN0(mol+)
+pN0a	pN0a
+pN1	pN1
+pN1a	pN1a
+pN1a(sn)	pN1a(sn)
+pN1b	pN1b
+pN1c	pN1c
+pN1mi	pN1mi
+pN2	pN2
+pN2a	pN2a
+pN2b	pN2b
+pN2c	pN2c
+pN2mi	pN2mi
+pN3	pN3
+pN3a	pN3a
+pN3b	pN3b
+pN3c	pN3c
+pNX	pNX
+```
+
+==== Koder for patologiske metastaser (pM)
+```
+pM1	pM1
+pM1a	pM1a
+pM1a(0)	pM1a(0)
+pM1a(1)	pM1a(1)
+pM1b	pM1b
+pM1b(0)	pM1b(0)
+pM1b(1)	pM1b(1)
+pM1c	pM1c
+pM1c(0)	pM1c(0)
+pM1c(1)	pM1c(1)
+pM1d	pM1d
+pM1d(0)	pM1d(0)
+pM1d(1)	pM1d(1)
+```
+
+== Klinisk TNM etter neoadjuvant behandling (ycTNM)
+
+Kodeliste:: no.onk.tmn
+
+==== Koder for yTNM – vurdering av primærtumor etter neoadjuvant behandling (ycT)
+```
+yT0	ycT0
+yT1	ycT1
+yT1a	ycT1a
+yT1a1	ycT1a1
+yT1a2	ycT1a2
+yT1b	ycT1b
+yT1b1	ycT1b1
+yT1b2	ycT1b2
+yT1b3	ycT1b3
+yT1c	ycT1yc
+yT1c1	ycT1yc1
+yT1c2	ycT1yc2
+yT1c3	ycT1yc3
+yT1d	ycT1d
+yT1mi	ycT1mi
+yT2	ycT2
+yT2a	ycT2a
+yT2a1	ycT2a1
+yT2a2	ycT2a2
+yT2b	ycT2b
+yT2c	ycT2yc
+yT2d	ycT2d
+yT3	ycT3
+yT3a	ycT3a
+yT3b	ycT3b
+yT3c	ycT3yc
+yT3d	ycT3d
+yT3e	ycT3e
+yT4	ycT4
+yT4a	ycT4a
+yT4b	ycT4b
+yT4c	ycT4yc
+yT4d	ycT4d
+yT4e	ycT4e
+yTX	ycTX
+yTa	ycTa
+yTis	ycTis
+yTis(DIS)	ycTis(DCIS)
+yTis(LAMN)	ycTis(LAMN)
+yTis(Paget)	ycTis(Paget)
+```
+
+==== Koder for vurdering av lymfeknutemetastaser etter neoadjuvant behandling (ycN)
+```
+yN0	ycN0
+yN0(i+)	ycN0(i+)
+yN0a	ycN0a
+yN0b	ycN0b
+yN1	ycN1
+yN1a	ycN1a
+yN1b	ycN1b
+yN1c	ycN1yc
+yN1mi	ycN1mi
+yN2	ycN2
+yN2a	ycN2a
+yN2b	ycN2b
+yN2c	ycN2yc
+yN2mi	ycN2mi
+yN3	ycN3
+yN3a	ycN3a
+yN3b	ycN3b
+yN3c	ycN3yc
+yNX	ycNX
+```
+
+==== Koder for metastaser etter neoadjuvant behandling (ycM)
+```
+yM0	ycM0
+yM0(i+)	ycM0(i+)
+yM1	ycM1
+yM1a	ycM1a
+yM1a(0)	ycM1a(0)
+yM1a(1)	ycM1a(1)
+yM1b	ycM1b
+yM1b(0)	ycM1b(0)
+yM1b(1)	ycM1b(1)
+yM1c	ycM1yc
+yM1c(0)	ycM1yc(0)
+yM1c(1)	ycM1yc(1)
+yM1c1	ycM1yc1
+yM1c2	ycM1yc2
+yM1d	ycM1d
+yM1d(0)	ycM1d(0)
+yM1d(1)	ycM1d(1)
+```
+
+== Patologisk TNM etter neoadjuvant behandling (ypTNM)
+
+Kodeliste:: no.onk.tmn
+
+==== Koder for patologiske vurdering av primærtumor etter neoadjuvant behandling (ypT)
+```
+ypT0	ypT0
+ypT1	ypT1
+ypT1a	ypT1a
+ypT1a1	ypT1a1
+ypT1a2	ypT1a2
+ypT1b	ypT1b
+ypT1b1	ypT1b1
+ypT1b2	ypT1b2
+ypT1b3	ypT1b3
+ypT1c	ypT1c
+ypT1c1	ypT1c1
+ypT1c2	ypT1c2
+ypT1c3	ypT1c3
+ypT1d	ypT1d
+ypT1mi	ypT1mi
+ypT2	ypT2
+ypT2a	ypT2a
+ypT2a1	ypT2a1
+ypT2a2	ypT2a2
+ypT2b	ypT2b
+ypT2c	ypT2c
+ypT2d	ypT2d
+ypT3	ypT3
+ypT3a	ypT3a
+ypT3b	ypT3b
+ypT3c	ypT3c
+ypT3d	ypT3d
+ypT4	ypT4
+ypT4a	ypT4a
+ypT4b	ypT4b
+ypT4c	ypT4c
+ypT4d	ypT4d
+ypT4e	ypT4e
+ypTX	ypTX
+ypTa	ypTa
+ypTis	ypTis
+ypTis(DCIS)	ypTis(DCIS)
+ypTis(LAMN)	ypTis(LAMN)
+ypTis(Paget)	ypTis(Paget)
+```
+
+==== Koder for patologisk vurdering av lymfeknutemetastaser etter neoadjuvant behandling (ypN)
+```
+ypN0	ypN0
+ypN0(i+)	ypN0(i+)
+ypN0(mol+)	ypN0(mol+)
+ypN0a	ypN0a
+ypN1	ypN1
+ypN1a	ypN1a
+ypN1a(sn)	ypN1a(sn)
+ypN1b	ypN1b
+ypN1c	ypN1c
+ypN1mi	ypN1mi
+ypN2	ypN2
+ypN2a	ypN2a
+ypN2b	ypN2b
+ypN2c	ypN2c
+ypN2mi	ypN2mi
+ypN3	ypN3
+ypN3a	ypN3a
+ypN3b	ypN3b
+ypN3c	ypN3c
+ypNX	ypNX
+```
+
+==== Koder for metastaser etter neoadjuvant behandling (ypM)
+```
+ypM1	ypM1
+ypM1a	ypM1a
+ypM1a(0)	ypM1a(0)
+ypM1a(1)	ypM1a(1)
+ypM1b	ypM1b
+ypM1b(0)	ypM1b(0)
+ypM1b(1)	ypM1b(1)
+ypM1c	ypM1c
+ypM1c(0)	ypM1c(0)
+ypM1c(1)	ypM1c(1)
+ypM1d	ypM1d
+ypM1d(0)	ypM1d(0)
+ypM1d(1)	ypM1d(1)
+```
+
+== Stadium
+
+Kodeliste:: no.onk.tmn.stadium
+
+==== Koder for stadium
+```
+0	Stadium 0
+I	Stadium I
+II	Stadium II
+III	Stadium III
+IV	Stadium IV
+```
