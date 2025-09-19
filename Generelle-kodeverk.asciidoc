@@ -22,4 +22,6 @@ Lokale kodeverk som er i bruk i strukturert kreftjournal
 |no.onk.sosiale_forhold |OA|Kartlegging av om individet har omsorgsansvar
 |no.onk.sosiale_forhold |BPU18|Barn som pårørende
 |no.onk.sosiale_forhold |O18|Ansvarlig for barn/andre over 18 år
+|no.onk.substansbruk|osub|Annen substans
+
 |===
