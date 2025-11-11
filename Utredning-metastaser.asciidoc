@@ -42,9 +42,9 @@ Datamodellene for beskrivelse av kreftsykdommen med primærtumor og sekundærtum
 |at0002|Problem/diagnosenavn
 a|Dette er påkrevet felt i arketypen. I kreftjournal settes dette som faste SNOMED-CT koder for å klassifisere hvilken tilstand som beskrives 
 
-Primærtumor:: 55342001 Neoplastisk sykdom
-Regional lymfeknute:: 399374009	Regionale lymfeknutemetastaser
-Fjernmetastase:: 399409002	Fjernmetastase
+Primærtumor:: 55342001 Neoplastisk sykdom (Neoplastic disease (disorder))
+Regional lymfeknute:: 399374009	Regionale lymfeknutemetastaser (Regional lymph node metastasis present (finding))
+Fjernmetastase:: 399409002	Fjernmetastase (Distant metastasis present (finding))
 
 |at0009|Klinisk beskrivelse 
 | Fritekst
